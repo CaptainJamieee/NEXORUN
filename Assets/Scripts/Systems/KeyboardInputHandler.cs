@@ -1,0 +1,58 @@
+using System;
+using Game.Core.Abstractions;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using VContainer.Unity;
+
+namespace Game.Systems
+{
+    public class KeyboardInputHandler : IInputHandler, IStartable, IDisposable
+    {
+        public event Action OnUp;
+        public event Action OnLeft;
+        public event Action OnDown;
+        public event Action OnRight;
+
+        private readonly GameplayActions _actions;
+
+        public KeyboardInputHandler(GameplayActions actions)
+        {
+            _actions = actions ?? throw new NullReferenceException("actions");
+        }
+
+        public void Start()
+        {
+            _actions.Movement.Up.performed += MoveUp;
+            _actions.Movement.Left.performed += MoveLeft;
+            _actions.Movement.Down.performed += MoveDown;
+            _actions.Movement.Right.performed += MoveRight;
+            
+            _actions.Enable();
+        }
+
+        private void MoveRight(InputAction.CallbackContext context)
+        {
+            OnRight?.Invoke();
+        }
+
+        private void MoveDown(InputAction.CallbackContext context)
+        {
+            OnDown?.Invoke();
+        }
+
+        private void MoveLeft(InputAction.CallbackContext context)
+        {
+            OnLeft?.Invoke();
+        }
+
+        private void MoveUp(InputAction.CallbackContext context)
+        {
+            OnUp?.Invoke();
+        }
+
+        public void Dispose()
+        {
+            _actions.Disable();
+        }
+    }
+}

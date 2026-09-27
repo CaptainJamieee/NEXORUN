@@ -67,5 +67,8 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Project Runner.slnx"
+    "dotnet.defaultSolution": "Project Runner.slnx",
+    "cSpell.words": [
+        "Mathf"
+    ]
 }

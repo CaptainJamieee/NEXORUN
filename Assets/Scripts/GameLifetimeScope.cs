@@ -1,0 +1,30 @@
+using Game.Core.Abstractions;
+using Game.Systems;
+using VContainer;
+using VContainer.Unity;
+using UnityEngine;
+using Game.Components;
+using Game.Configs;
+using Game.Factories;
+
+public class GameLifetimeScope : LifetimeScope
+{   
+    [SerializeField] private PlayerLocomotion _playerLoco;
+    [SerializeField] private SectionConfig _sectionConfig;
+    [SerializeField] private Section _firstSection;
+
+    protected override void Configure(IContainerBuilder builder)
+    {
+        builder.Register<GameplayActions>(Lifetime.Singleton);
+        builder.Register<SectionFactory>(Lifetime.Singleton).As<ISectionFactory>();
+
+        // Entry points
+        builder.RegisterEntryPoint<KeyboardInputHandler>(Lifetime.Scoped).As<IInputHandler>();
+        builder.RegisterEntryPoint<SectionManager>(Lifetime.Scoped);
+
+        // Instances
+        builder.RegisterInstance(_playerLoco).As<IPlayerLocomotion>();
+        builder.RegisterInstance(_sectionConfig);  
+        builder.RegisterInstance(_firstSection).As<ISection>();
+    }
+}
