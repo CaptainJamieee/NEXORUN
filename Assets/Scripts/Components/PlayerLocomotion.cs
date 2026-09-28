@@ -1,5 +1,6 @@
 using System;
 using DG.Tweening;
+using Game.Configs;
 using Game.Core.Abstractions;
 using UnityEngine;
 using VContainer;
@@ -23,18 +24,27 @@ namespace Game.Components
         private Transform _transform;
         private IInputHandler _input;
         private IGameManager _game;
+        private PlayerConfig _config;
 
         [Inject]
-        public void Construct(IInputHandler input, IGameManager game)
+        public void Construct(IInputHandler input, IGameManager game, PlayerConfig config)
         {
+            if (config == null) throw new NullReferenceException("config");
+
             _input = input ?? throw new NullReferenceException("input");
             _game = game ?? throw new NullReferenceException("game");
+            _config = config;
         }
 
         #region Unity Lifecycle
         private void Awake()
         {
             _transform = transform;
+        }
+
+        private void Start()
+        {
+            MoveSpeed = _config.BaseMoveSpeed;
         }
 
         private void OnEnable()

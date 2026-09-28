@@ -11,7 +11,9 @@ public class GameLifetimeScope : LifetimeScope
 {   
     [SerializeField] private PlayerLocomotion _playerLoco;
     [SerializeField] private SectionConfig _sectionConfig;
+    [SerializeField] private PlayerConfig _playerConfig;
     [SerializeField] private Section _firstSection;
+
 
     protected override void Configure(IContainerBuilder builder)
     {
@@ -25,7 +27,8 @@ public class GameLifetimeScope : LifetimeScope
 
         // Instances
         builder.RegisterInstance(_playerLoco).As<IPlayerLocomotion>();
-        builder.RegisterInstance(_sectionConfig);  
+        builder.RegisterInstance(_sectionConfig);
+        builder.RegisterInstance(_playerConfig);  
         builder.RegisterInstance(_firstSection).As<ISection>();
     }
 }
