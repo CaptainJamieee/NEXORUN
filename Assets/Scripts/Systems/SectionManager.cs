@@ -5,9 +5,9 @@ using VContainer.Unity;
 
 namespace Game.Systems
 {
-    public class SectionManager : IStartable, ITickable
+    public class SectionManager : IStartable, ITickable, ISectionManager
     {   
-        public float Speed {get => _speed; private set => _speed = value;}
+        public float Speed {get => _speed; set => _speed = value;}
 
         private ISection _currentSection;
         private ISection _previousSection;
@@ -15,10 +15,12 @@ namespace Game.Systems
         private float _speed = 10;
         
         private readonly ISectionFactory _factory;
+        private readonly IGameManager _game;
 
-        public SectionManager(ISectionFactory factory, ISection firstSection)
+        public SectionManager(ISectionFactory factory, IGameManager game, ISection firstSection)
         {
             _factory = factory ?? throw new NullReferenceException("factory");
+            _game = game ?? throw new NullReferenceException("game");
             _currentSection = firstSection ?? throw new NullReferenceException("firstSection");
         }
 
@@ -28,7 +30,9 @@ namespace Game.Systems
         }
 
         public void Tick()
-        {   
+        {  
+            if (!_game.IsPlaying()) return;
+
             float movement = Speed * Time.deltaTime;
 
             if (_currentSection != null)

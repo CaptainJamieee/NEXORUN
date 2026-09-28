@@ -17,6 +17,7 @@ public class GameLifetimeScope : LifetimeScope
     {
         builder.Register<GameplayActions>(Lifetime.Singleton);
         builder.Register<SectionFactory>(Lifetime.Singleton).As<ISectionFactory>();
+        builder.Register<GameManager>(Lifetime.Singleton).As<IGameManager>();
 
         // Entry points
         builder.RegisterEntryPoint<KeyboardInputHandler>(Lifetime.Scoped).As<IInputHandler>();

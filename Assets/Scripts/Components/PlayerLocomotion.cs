@@ -22,11 +22,13 @@ namespace Game.Components
 
         private Transform _transform;
         private IInputHandler _input;
+        private IGameManager _game;
 
         [Inject]
-        public void Construct(IInputHandler input)
+        public void Construct(IInputHandler input, IGameManager game)
         {
             _input = input ?? throw new NullReferenceException("input");
+            _game = game ?? throw new NullReferenceException("game");
         }
 
         #region Unity Lifecycle
@@ -50,13 +52,17 @@ namespace Game.Components
         #endregion
 
         private void MoveLeft()
-        {
+        {   
+            if (!_game.IsPlaying()) return;
+
             TargetLane = CurrentLane - 1;
             MoveToTarget();     
         }
 
         private void MoveRight()
         {
+            if (!_game.IsPlaying()) return;
+
             TargetLane = CurrentLane + 1;
             MoveToTarget();
         }
