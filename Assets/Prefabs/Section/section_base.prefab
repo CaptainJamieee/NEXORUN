@@ -411,6 +411,7 @@ GameObject:
   - component: {fileID: 3613868548535654291}
   - component: {fileID: 9141225146606295692}
   - component: {fileID: 2425488293167745897}
+  - component: {fileID: 2085780097075328667}
   m_Layer: 0
   m_Name: Cube (8)
   m_TagString: Untagged
@@ -511,6 +512,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2085780097075328667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1691670979768739541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &2115945197638620284
 GameObject:
   m_ObjectHideFlags: 0
@@ -523,6 +536,7 @@ GameObject:
   - component: {fileID: 5663087761423661962}
   - component: {fileID: 3198237545477152890}
   - component: {fileID: 3583257066192153671}
+  - component: {fileID: 3376906403010231450}
   m_Layer: 0
   m_Name: Cube (3)
   m_TagString: Untagged
@@ -623,6 +637,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &3376906403010231450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2115945197638620284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &2771703649558535436
 GameObject:
   m_ObjectHideFlags: 0
@@ -635,6 +661,7 @@ GameObject:
   - component: {fileID: 1082876601122563353}
   - component: {fileID: 8456829034511751889}
   - component: {fileID: 6218630193865798155}
+  - component: {fileID: 5668093004897251817}
   m_Layer: 0
   m_Name: Cube (5)
   m_TagString: Untagged
@@ -735,6 +762,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5668093004897251817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2771703649558535436}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &4064685376495651390
 GameObject:
   m_ObjectHideFlags: 0
@@ -747,6 +786,7 @@ GameObject:
   - component: {fileID: 3472520019426368717}
   - component: {fileID: 930330173576289931}
   - component: {fileID: 2965056685969211269}
+  - component: {fileID: 6936257159197564511}
   m_Layer: 0
   m_Name: Cube (12)
   m_TagString: Untagged
@@ -847,6 +887,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6936257159197564511
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4064685376495651390}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &4478367818120298506
 GameObject:
   m_ObjectHideFlags: 0
@@ -859,6 +911,7 @@ GameObject:
   - component: {fileID: 2109004571359734153}
   - component: {fileID: 8423762871678711277}
   - component: {fileID: 6842962552556352089}
+  - component: {fileID: 6426560513452999535}
   m_Layer: 0
   m_Name: Cube (7)
   m_TagString: Untagged
@@ -959,6 +1012,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6426560513452999535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4478367818120298506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &5096017408431453783
 GameObject:
   m_ObjectHideFlags: 0
@@ -971,6 +1036,7 @@ GameObject:
   - component: {fileID: 9060101026750091727}
   - component: {fileID: 7147660821420110487}
   - component: {fileID: 697542239406852907}
+  - component: {fileID: 564700693718141653}
   m_Layer: 0
   m_Name: Cube (4)
   m_TagString: Untagged
@@ -1071,6 +1137,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &564700693718141653
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5096017408431453783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &5907619662358176967
 GameObject:
   m_ObjectHideFlags: 0
@@ -1083,6 +1161,7 @@ GameObject:
   - component: {fileID: 7352433438145780123}
   - component: {fileID: 107742401862448929}
   - component: {fileID: 7556903522486383094}
+  - component: {fileID: 6169994095025508884}
   m_Layer: 0
   m_Name: Cube (9)
   m_TagString: Untagged
@@ -1183,6 +1262,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6169994095025508884
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5907619662358176967}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &6178907870273896264
 GameObject:
   m_ObjectHideFlags: 0
@@ -1231,6 +1322,7 @@ GameObject:
   - component: {fileID: 7861020075998374400}
   - component: {fileID: 5667035369318954464}
   - component: {fileID: 8624677315322621518}
+  - component: {fileID: 6349650488977649005}
   m_Layer: 0
   m_Name: Cube (11)
   m_TagString: Untagged
@@ -1331,6 +1423,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6349650488977649005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6629954248369933277}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &7411993753944409377
 GameObject:
   m_ObjectHideFlags: 0
@@ -1343,6 +1447,7 @@ GameObject:
   - component: {fileID: 6978617411434068728}
   - component: {fileID: 4054428102203033293}
   - component: {fileID: 567956958136636966}
+  - component: {fileID: 5030041583229248727}
   m_Layer: 0
   m_Name: Cube (10)
   m_TagString: Untagged
@@ -1443,6 +1548,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5030041583229248727
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7411993753944409377}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &7472154367686313824
 GameObject:
   m_ObjectHideFlags: 0
@@ -1797,6 +1914,7 @@ GameObject:
   - component: {fileID: 2202819134711249477}
   - component: {fileID: 7955732507578566159}
   - component: {fileID: 7772551326696414956}
+  - component: {fileID: 6242778179267746961}
   m_Layer: 0
   m_Name: Cube (6)
   m_TagString: Untagged
@@ -1897,6 +2015,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6242778179267746961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8957143182849495824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a308843e31b1441b2448f740b9d2b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Wall
 --- !u!1 &9217710942187135945
 GameObject:
   m_ObjectHideFlags: 0
