@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 3591035413504548801}
   - component: {fileID: 8037889285864591809}
   - component: {fileID: 1546568146125513136}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Ground (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -191,7 +191,7 @@ GameObject:
   - component: {fileID: 2378987684030922043}
   - component: {fileID: 3427044811605396923}
   - component: {fileID: 7947856621330945387}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Ground (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -510,8 +510,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &2085780097075328667
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -635,8 +635,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &3376906403010231450
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -760,8 +760,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &5668093004897251817
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -885,8 +885,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &6936257159197564511
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1010,8 +1010,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &6426560513452999535
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1135,8 +1135,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &564700693718141653
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1260,8 +1260,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &6169994095025508884
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1421,8 +1421,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &6349650488977649005
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1546,8 +1546,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &5030041583229248727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1572,7 +1572,7 @@ GameObject:
   - component: {fileID: 2312082219428626786}
   - component: {fileID: 6666296639009876698}
   - component: {fileID: 3333576033973893190}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Ground (3)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1685,7 +1685,7 @@ GameObject:
   - component: {fileID: 6790249924609443673}
   - component: {fileID: 2474335792871260229}
   - component: {fileID: 5015182343189497056}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Ground (4)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2013,8 +2013,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 18, z: 1}
+  m_Center: {x: 0, y: 8.5, z: 0}
 --- !u!114 &6242778179267746961
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2039,7 +2039,7 @@ GameObject:
   - component: {fileID: 5533916970823175057}
   - component: {fileID: 1480305432165170561}
   - component: {fileID: 4344776265205337509}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Ground
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -1,27 +1,63 @@
 using System;
+using System.ComponentModel;
 using DG.Tweening;
 using Game.Configs;
 using Game.Core.Abstractions;
+using Game.Enums;
+using ImprovedTimers;
 using UnityEngine;
 using VContainer;
 
 namespace Game.Components
 {   
+    [RequireComponent(typeof(CapsuleCollider))]
     public class PlayerLocomotion : MonoBehaviour, IPlayerLocomotion
     {   
         public int CurrentLane {get => _currLane; private set => _currLane = value;}
         public int PreviousLane {get => _prevLane; private set => _prevLane = value;}
         public int TargetLane {get => _targetLane; private set => _targetLane = value;}
+
         public float MoveSpeed {get => _moveSpeed; private set => _moveSpeed = value;}
+        public float JumpHeight {get => _jumpHeight; private set => _jumpHeight = value;}
+
+        public bool ApplyGravity {get => _applyGravity; private set => _applyGravity = value;}
+        public bool IsGrounded {get => _isGrounded; private set
+            {
+                _isGrounded = value;
+                OnIsGroundedChanged?.Invoke(value);
+            }
+        } 
+        public bool IsCrouching {get => _crouchTimer.IsRunning;}
+        public float VertVelocity {get => _vertVelocity; private set => _vertVelocity = value;}
+        public float Gravity {get => _gravity; private set  => _gravity = value;}
 
         [SerializeField] private int _currLane = 0;
         [SerializeField] private int _prevLane = 0;
         [SerializeField] private int _targetLane = 0;
+        
         [SerializeField] private float _moveSpeed = 5;
+        [SerializeField] private float _jumpHeight = 2;
+        
+        [SerializeField] private bool _applyGravity = true;
+        [SerializeField] private bool _isGrounded = true;
+        [SerializeField] private float _vertVelocity = 0f;
+        [SerializeField] private float _gravity = 10;
+
+        public event Action OnCrouchBegin;
+        public event Action OnCrouchEnd;
+        public event Action OnJump;
+        public event Action OnLanding;
+        public event Action<bool> OnIsGroundedChanged;
 
         private Tween _movementTween;
 
+        private CountdownTimer _crouchTimer;
+        private float _crouchDuration = 1f;
+
+        private ICollisionNotification _colNotification;
+        private CapsuleCollider _collider; 
         private Transform _transform;
+        
         private IInputHandler _input;
         private IGameManager _game;
         private PlayerConfig _config;
@@ -40,23 +76,43 @@ namespace Game.Components
         private void Awake()
         {
             _transform = transform;
+            _collider = GetComponent<CapsuleCollider>();
+            _colNotification = GetComponent<ICollisionNotification>() ?? throw new NullReferenceException("colNotification");
         }
 
         private void Start()
         {
             MoveSpeed = _config.BaseMoveSpeed;
+
+            _crouchTimer = new(_crouchDuration);
+            _crouchTimer.OnTimerStop += EndCrouch;
+        }
+
+        private void Update()
+        {   
+            float delta = Time.deltaTime;
+
+            CheckIfGrounded();
+            HandleVerticalMovement(delta);
+            _transform.position += new Vector3(0, VertVelocity * delta, 0);
         }
 
         private void OnEnable()
         {
             _input.OnLeft += MoveLeft;
             _input.OnRight += MoveRight;
+            _input.OnUp += Jump;
+            _input.OnDown += Crouch;
+            _colNotification.OnHitStumble += HandleStumbleHit;
         }
 
         private void OnDisable()
         {
             _input.OnLeft -= MoveLeft;
             _input.OnRight -= MoveRight;      
+            _input.OnUp -= Jump;
+            _input.OnDown -= Crouch;
+            _colNotification.OnHitStumble -= HandleStumbleHit;
         }
 
         #endregion
@@ -77,13 +133,76 @@ namespace Game.Components
             MoveToTarget();
         }
 
+        private void Jump()
+        {
+            if (!_game.IsPlaying() || !IsGrounded) return;
+
+            VertVelocity = Mathf.Sqrt(2.0f * Gravity * JumpHeight);
+            OnJump?.Invoke();
+        }
+
+        private void Crouch()
+        {
+            if (!_game.IsPlaying()) return;
+
+            if (!IsGrounded)
+            {   
+                VertVelocity -= 30f;
+                return;
+            }
+
+            OnCrouchBegin?.Invoke();
+
+            _collider.height = 1f;
+            _collider.center = new Vector3(0, -0.5f, 0);
+            VertVelocity -= 10;
+
+            _crouchTimer.Reset();
+            _crouchTimer.Start();
+        }
+
+        private void EndCrouch()
+        {
+            OnCrouchEnd?.Invoke();
+            _collider.height = 2f;
+            _collider.center = Vector3.zero;
+        }
+
         private void MoveToTarget()
         {   
             _movementTween?.Kill();
 
             float distance = Mathf.Abs(_transform.position.x - TargetLane * 3);
             _movementTween = _transform.DOMoveX(TargetLane * 3, distance / MoveSpeed);
+            PreviousLane = CurrentLane;
             CurrentLane = TargetLane;
+        }
+
+        private void HandleVerticalMovement(float delta)
+        {
+            if (IsGrounded && VertVelocity <= 0)
+            {
+                VertVelocity = 0;
+                return;
+            }
+            
+            VertVelocity -= _gravity * delta;
+        }
+
+        private void CheckIfGrounded()
+        {
+            bool val = Physics.Raycast(_transform.position, Vector3.down, 1.1f, LayerMask.GetMask("Walkable"));
+            if (val != IsGrounded && val == true) OnLanding?.Invoke();
+            IsGrounded = val;
+        }
+
+        private void HandleStumbleHit(CollisionType type)
+        {
+            if (type == CollisionType.Side)
+            {
+                TargetLane = PreviousLane;
+                MoveToTarget();
+            }
         }
     }
 }
