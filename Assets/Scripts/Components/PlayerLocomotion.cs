@@ -59,6 +59,7 @@ namespace Game.Components
         private float _crouchDuration = 1f;
 
         private ICollisionNotification _colNotification;
+        private IPlayerFlags _playerFlags;
         private CharacterController _char;
         private CapsuleCollider _collider; 
         private Transform _transform;
@@ -84,11 +85,13 @@ namespace Game.Components
             _collider = GetComponent<CapsuleCollider>();
             _char = GetComponent<CharacterController>();
             _colNotification = GetComponent<ICollisionNotification>() ?? throw new NullReferenceException("colNotification");
+            _playerFlags = GetComponent<IPlayerFlags>() ?? throw new NullReferenceException("playerFlags");
         }
 
         private void Start()
         {
             MoveSpeed = _config.BaseMoveSpeed;
+            JumpHeight = _config.BaseJumpHeight;
             _xPos = _transform.position.x;
 
             _crouchTimer = new(_crouchDuration);
@@ -130,6 +133,7 @@ namespace Game.Components
         private void MoveLeft()
         {   
             if (!_game.IsPlaying()) return;
+            if (_playerFlags.IsStunned) return;
 
             TargetLane = CurrentLane - 1;
             MoveToTarget();     
@@ -138,6 +142,7 @@ namespace Game.Components
         private void MoveRight()
         {
             if (!_game.IsPlaying()) return;
+            if (_playerFlags.IsStunned) return;
 
             TargetLane = CurrentLane + 1;
             MoveToTarget();
@@ -146,6 +151,7 @@ namespace Game.Components
         private void Jump()
         {
             if (!_game.IsPlaying() || !IsGrounded) return;
+            if (_playerFlags.IsStunned) return;
 
             VertVelocity = Mathf.Sqrt(2.0f * Gravity * JumpHeight);
             OnJump?.Invoke();
@@ -154,6 +160,7 @@ namespace Game.Components
         private void Crouch()
         {
             if (!_game.IsPlaying()) return;
+            if (_playerFlags.IsStunned) return;
 
             if (!IsGrounded)
             {   
@@ -185,8 +192,7 @@ namespace Game.Components
             float distance = Mathf.Abs(_xPos - TargetLane * 3);
 
             _movementTween = DOTween.To(() => _xPos, v => _xPos = v, TargetLane * 3, distance / MoveSpeed)
-                .SetEase(Ease.InOutQuad)    
-                .OnComplete(() => _xPos = TargetLane * 3);
+                .SetEase(Ease.OutQuad);
 
             PreviousLane = CurrentLane;
             CurrentLane = TargetLane;

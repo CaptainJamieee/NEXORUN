@@ -6,5 +6,6 @@ namespace Game.Configs
     public class PlayerConfig : ScriptableObject
     {
         public float BaseMoveSpeed;
+        public float BaseJumpHeight;
     }
 }

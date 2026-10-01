@@ -1,6 +1,7 @@
 using System;
 using Game.Core.Abstractions;
 using Game.Enums;
+using ImprovedTimers;
 using UnityEngine;
 
 namespace Game.Components
@@ -8,9 +9,14 @@ namespace Game.Components
     [RequireComponent(typeof(Collider))]
     public class PlayerCollisionHandler : MonoBehaviour, ICollisionNotification
     {   
+        public bool HasGrace => _graceTimer.IsRunning;
+
         public event Action<CollisionType> OnHitStumble;
         public event Action<CollisionType> OnHitFatal;
         public event Action<CollisionType> OnHitIgnore;
+
+        private CountdownTimer _graceTimer;
+        private float _graceDuration = 0.35f;
         
         private Collider _collider;
 
@@ -19,9 +25,15 @@ namespace Game.Components
             _collider = GetComponent<Collider>();
         }
 
+        private void Start()
+        {
+            _graceTimer = new(_graceDuration);
+        }
+
         private void OnTriggerEnter(Collider other)
         {
             if (!other.TryGetComponent(out ICollidable collidable)) return;
+            if (HasGrace) return;
         
             var type = ClassifyCollision(other);
             HandleCollision(collidable, type);
@@ -52,6 +64,10 @@ namespace Game.Components
                     return;
                 case CollisionResponse.Stumble:
                     Debug.Log("Stumble");
+
+                    _graceTimer.Reset();
+                    _graceTimer.Start();
+                    
                     OnHitStumble?.Invoke(type);
                     return;
                 case CollisionResponse.Fatal:
