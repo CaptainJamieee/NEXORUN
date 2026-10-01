@@ -1,5 +1,4 @@
 using System;
-using System.ComponentModel;
 using DG.Tweening;
 using Game.Configs;
 using Game.Core.Abstractions;
@@ -10,7 +9,7 @@ using VContainer;
 
 namespace Game.Components
 {   
-    [RequireComponent(typeof(CapsuleCollider))]
+    [RequireComponent(typeof(CharacterController))]
     public class PlayerLocomotion : MonoBehaviour, IPlayerLocomotion
     {   
         public int CurrentLane {get => _currLane; private set => _currLane = value;}
@@ -31,15 +30,18 @@ namespace Game.Components
         public float VertVelocity {get => _vertVelocity; private set => _vertVelocity = value;}
         public float Gravity {get => _gravity; private set  => _gravity = value;}
 
+        [Header("Lanes")]
         [SerializeField] private int _currLane = 0;
         [SerializeField] private int _prevLane = 0;
         [SerializeField] private int _targetLane = 0;
         
+        [Header("Stats")]
         [SerializeField] private float _moveSpeed = 5;
         [SerializeField] private float _jumpHeight = 2;
         
-        [SerializeField] private bool _applyGravity = true;
+        [Header("Gravity")]
         [SerializeField] private bool _isGrounded = true;
+        [SerializeField] private bool _applyGravity = true;
         [SerializeField] private float _vertVelocity = 0f;
         [SerializeField] private float _gravity = 10;
 
@@ -50,11 +52,14 @@ namespace Game.Components
         public event Action<bool> OnIsGroundedChanged;
 
         private Tween _movementTween;
+        private float _xPos = 0;
+        private float _xMove = 0;
 
         private CountdownTimer _crouchTimer;
         private float _crouchDuration = 1f;
 
         private ICollisionNotification _colNotification;
+        private CharacterController _char;
         private CapsuleCollider _collider; 
         private Transform _transform;
         
@@ -77,12 +82,14 @@ namespace Game.Components
         {
             _transform = transform;
             _collider = GetComponent<CapsuleCollider>();
+            _char = GetComponent<CharacterController>();
             _colNotification = GetComponent<ICollisionNotification>() ?? throw new NullReferenceException("colNotification");
         }
 
         private void Start()
         {
             MoveSpeed = _config.BaseMoveSpeed;
+            _xPos = _transform.position.x;
 
             _crouchTimer = new(_crouchDuration);
             _crouchTimer.OnTimerStop += EndCrouch;
@@ -94,7 +101,10 @@ namespace Game.Components
 
             CheckIfGrounded();
             HandleVerticalMovement(delta);
-            _transform.position += new Vector3(0, VertVelocity * delta, 0);
+
+            _xMove = _xPos - _transform.position.x;
+            var move = new Vector3(_xMove, VertVelocity * delta, 0);
+            _char.Move(move);
         }
 
         private void OnEnable()
@@ -172,8 +182,12 @@ namespace Game.Components
         {   
             _movementTween?.Kill();
 
-            float distance = Mathf.Abs(_transform.position.x - TargetLane * 3);
-            _movementTween = _transform.DOMoveX(TargetLane * 3, distance / MoveSpeed);
+            float distance = Mathf.Abs(_xPos - TargetLane * 3);
+
+            _movementTween = DOTween.To(() => _xPos, v => _xPos = v, TargetLane * 3, distance / MoveSpeed)
+                .SetEase(Ease.InOutQuad)    
+                .OnComplete(() => _xPos = TargetLane * 3);
+
             PreviousLane = CurrentLane;
             CurrentLane = TargetLane;
         }
