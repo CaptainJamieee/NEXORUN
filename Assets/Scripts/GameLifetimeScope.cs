@@ -10,6 +10,7 @@ using Game.Factories;
 public class GameLifetimeScope : LifetimeScope
 {   
     [SerializeField] private PlayerLocomotion _playerLoco;
+    [SerializeField] private PlayerAnimator _playerAnim;
     [SerializeField] private SectionConfig _sectionConfig;
     [SerializeField] private PlayerConfig _playerConfig;
     [SerializeField] private Section _firstSection;

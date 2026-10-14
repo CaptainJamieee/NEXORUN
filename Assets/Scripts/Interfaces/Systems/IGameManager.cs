@@ -1,3 +1,4 @@
+using System;
 using Game.Enums;
 
 namespace Game.Core.Abstractions
@@ -5,6 +6,7 @@ namespace Game.Core.Abstractions
     public interface IGameManager
     {
         GameState State {get;}
+        event Action<GameState, GameState> OnStateChanged;
 
         void StartGame();
         void StopGame();

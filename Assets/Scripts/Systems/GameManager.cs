@@ -1,3 +1,4 @@
+using System;
 using Game.Core.Abstractions;
 using Game.Enums;
 
@@ -5,10 +6,15 @@ namespace Game.Systems
 {
     public class GameManager : IGameManager
     {
-        public GameState State {get => _state; set => _state = value;}
+        public GameState State {get => _state; set
+            {
+                OnStateChanged.Invoke(_state, value);
+                _state = value;
+            }
+        }
 
         private GameState _state = GameState.Inactive;
-
+        public event Action<GameState, GameState> OnStateChanged;
 
         public void StartGame()
         {

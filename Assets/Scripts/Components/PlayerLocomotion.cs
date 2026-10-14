@@ -20,12 +20,32 @@ namespace Game.Components
         public float JumpHeight {get => _jumpHeight; private set => _jumpHeight = value;}
 
         public bool ApplyGravity {get => _applyGravity; private set => _applyGravity = value;}
-        public bool IsGrounded {get => _isGrounded; private set
-            {
+        public bool IsGrounded 
+        {
+            get => _isGrounded;
+            private set
+            {   
+                if (value == _isGrounded) return;
+                // Only run this check if we are transitioning from true to false
+                if (!value && _isGrounded)
+                {
+                    if (_isGroundedStopwatch.CurrentTime < _minAirborneTime)
+                    {
+                        if (!_isGroundedStopwatch.IsRunning) 
+                            _isGroundedStopwatch.Start();
+                        return;
+                    }
+
+                    // Time has exceeded or met the minimum airborne threshold
+                    _isGroundedStopwatch.Reset();
+                    _isGroundedStopwatch.Stop();
+                }
+
                 _isGrounded = value;
                 OnIsGroundedChanged?.Invoke(value);
             }
-        } 
+        }
+
         public bool IsCrouching {get => _crouchTimer.IsRunning;}
         public float VertVelocity {get => _vertVelocity; private set => _vertVelocity = value;}
         public float Gravity {get => _gravity; private set  => _gravity = value;}
@@ -50,6 +70,8 @@ namespace Game.Components
         public event Action OnJump;
         public event Action OnLanding;
         public event Action<bool> OnIsGroundedChanged;
+        public event Action OnLaneSwitchBegin;
+        public event Action OnLaneSwitchEnd;
 
         private Tween _movementTween;
         private float _xPos = 0;
@@ -58,10 +80,12 @@ namespace Game.Components
         private CountdownTimer _crouchTimer;
         private float _crouchDuration = 1f;
 
+        private StopwatchTimer _isGroundedStopwatch;
+        private float _minAirborneTime = 0.05f;
+
         private ICollisionNotification _colNotification;
         private IPlayerFlags _playerFlags;
         private CharacterController _char;
-        private CapsuleCollider _collider; 
         private Transform _transform;
         
         private IInputHandler _input;
@@ -82,7 +106,6 @@ namespace Game.Components
         private void Awake()
         {
             _transform = transform;
-            _collider = GetComponent<CapsuleCollider>();
             _char = GetComponent<CharacterController>();
             _colNotification = GetComponent<ICollisionNotification>() ?? throw new NullReferenceException("colNotification");
             _playerFlags = GetComponent<IPlayerFlags>() ?? throw new NullReferenceException("playerFlags");
@@ -96,6 +119,9 @@ namespace Game.Components
 
             _crouchTimer = new(_crouchDuration);
             _crouchTimer.OnTimerStop += EndCrouch;
+
+            _isGroundedStopwatch = new();
+            _isGroundedStopwatch.Start();
         }
 
         private void Update()
@@ -154,6 +180,7 @@ namespace Game.Components
             if (_playerFlags.IsStunned) return;
 
             VertVelocity = Mathf.Sqrt(2.0f * Gravity * JumpHeight);
+            EndCrouch();
             OnJump?.Invoke();
         }
 
@@ -170,8 +197,8 @@ namespace Game.Components
 
             OnCrouchBegin?.Invoke();
 
-            _collider.height = 1f;
-            _collider.center = new Vector3(0, -0.5f, 0);
+            _char.height = 1f;
+            _char.center = new Vector3(0, 0.6f, 0);
             VertVelocity -= 10;
 
             _crouchTimer.Reset();
@@ -181,18 +208,22 @@ namespace Game.Components
         private void EndCrouch()
         {
             OnCrouchEnd?.Invoke();
-            _collider.height = 2f;
-            _collider.center = Vector3.zero;
+            _char.height = 2f;
+            _char.center = new Vector3(0, 1.1f, 0);
         }
 
         private void MoveToTarget()
         {   
+            if (_movementTween?.IsPlaying() == true)
+                OnLaneSwitchEnd?.Invoke();
+
             _movementTween?.Kill();
 
+            OnLaneSwitchBegin?.Invoke();
             float distance = Mathf.Abs(_xPos - TargetLane * 3);
 
             _movementTween = DOTween.To(() => _xPos, v => _xPos = v, TargetLane * 3, distance / MoveSpeed)
-                .SetEase(Ease.OutQuad);
+                .SetEase(Ease.OutQuad).OnComplete(() => OnLaneSwitchEnd?.Invoke());
 
             PreviousLane = CurrentLane;
             CurrentLane = TargetLane;
@@ -211,7 +242,7 @@ namespace Game.Components
 
         private void CheckIfGrounded()
         {
-            bool val = Physics.Raycast(_transform.position, Vector3.down, 1.1f, LayerMask.GetMask("Walkable"));
+            bool val = Physics.Raycast(_transform.position + Vector3.up * 0.5f, Vector3.down, 0.5f, LayerMask.GetMask("Walkable"));
             if (val != IsGrounded && val == true) OnLanding?.Invoke();
             IsGrounded = val;
         }

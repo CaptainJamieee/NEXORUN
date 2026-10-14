@@ -7,6 +7,8 @@ namespace Game.Core.Abstractions
         bool IsGrounded {get;}
         float VertVelocity {get;}
 
+        event Action OnLaneSwitchBegin;
+        event Action OnLaneSwitchEnd;
         event Action OnCrouchBegin;
         event Action OnCrouchEnd;
         event Action OnJump;
