@@ -13,6 +13,8 @@ namespace Game.Components
         public bool IsWounded => _woundedTimer.IsRunning;
 
         public event Action OnStumble;
+        public event Action OnStunEnd;
+        public event Action OnRecovered;
         public event Action<CollisionType> OnDeath;
 
         private CountdownTimer _stunTimer;
@@ -38,7 +40,9 @@ namespace Game.Components
         private void Start()
         {
             _stunTimer = new CountdownTimer(_stunDuration);
+            _stunTimer.OnTimerStop += OnStunEnd;
             _woundedTimer = new CountdownTimer(_woundedDuration);
+            _woundedTimer.OnTimerStop += OnRecovered;
         }
 
         private void OnEnable()
@@ -73,6 +77,7 @@ namespace Game.Components
         private void HandleFatality(CollisionType type)
         {   
             OnDeath?.Invoke(type);
+            _woundedTimer.Pause();
             _game.StopGame();
         }
     }

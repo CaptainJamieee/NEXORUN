@@ -6,11 +6,13 @@ using UnityEngine;
 using Game.Components;
 using Game.Configs;
 using Game.Factories;
+using Game;
 
 public class GameLifetimeScope : LifetimeScope
 {   
     [SerializeField] private PlayerLocomotion _playerLoco;
     [SerializeField] private PlayerAnimator _playerAnim;
+    [SerializeField] private PlayerManager _playerManager;
     [SerializeField] private SectionConfig _sectionConfig;
     [SerializeField] private PlayerConfig _playerConfig;
     [SerializeField] private Section _firstSection;
@@ -28,6 +30,7 @@ public class GameLifetimeScope : LifetimeScope
 
         // Instances
         builder.RegisterInstance(_playerLoco).As<IPlayerLocomotion>();
+        builder.RegisterInstance(_playerManager).As<IPlayerFlags, IPlayerNotification>();
         builder.RegisterInstance(_sectionConfig);
         builder.RegisterInstance(_playerConfig);  
         builder.RegisterInstance(_firstSection).As<ISection>();

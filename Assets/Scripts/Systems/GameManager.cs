@@ -5,7 +5,7 @@ using Game.Enums;
 namespace Game.Systems
 {
     public class GameManager : IGameManager
-    {
+    {   
         public GameState State {get => _state; set
             {
                 OnStateChanged.Invoke(_state, value);

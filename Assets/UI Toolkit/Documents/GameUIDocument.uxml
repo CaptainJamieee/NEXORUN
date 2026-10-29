@@ -1,8 +1,8 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
-    <Style src="project://database/Assets/UI%20Toolkit/GameStylesheet.uss?fileID=7433441132597879392&amp;guid=5a25db14587fd594e86e33f28828f0ff&amp;type=3#GameStylesheet"/>
+    <Style src="project://database/Assets/UI%20Toolkit/Stylesheets/GameStylesheet.uss?fileID=7433441132597879392&amp;guid=5a25db14587fd594e86e33f28828f0ff&amp;type=3#GameStylesheet"/>
     <ui:VisualElement name="container" class="container">
         <ui:GroupBox name="button-box" class="button-box">
-            <ui:Button text="Start" name="start-button" class="start-button"/>
+            <ui:Button text="Start" name="start-button" enabled="true" class="start-button"/>
         </ui:GroupBox>
     </ui:VisualElement>
 </ui:UXML>

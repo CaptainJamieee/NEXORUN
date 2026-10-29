@@ -62,7 +62,6 @@ namespace Game.Components
         {   
             _animator.SetBool(IsGrounded, value);
             _animator.SetFloat(SprintMulti, _currSprintMulti = value ? 1 : 0.2f);
-            Debug.Log("GroundedChanging!");
         }
 
         private void OnCrouchBegin()

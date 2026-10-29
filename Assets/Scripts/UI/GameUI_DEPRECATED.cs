@@ -1,8 +1,11 @@
 using System;
 using Game.Core.Abstractions;
+using Game.Enums;
 using UnityEngine;
 using UnityEngine.UIElements;
 using VContainer;
+
+// DEPRECATED
 
 namespace Game.UI
 {   
@@ -30,7 +33,6 @@ namespace Game.UI
         {
             _panel.RegisterUIReloadCallback(OnUIReload);
         }
-
 
         private void OnDisable()
         {
