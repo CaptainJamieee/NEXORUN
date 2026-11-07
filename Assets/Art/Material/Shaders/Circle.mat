@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Circle
-  m_Shader: {fileID: 4800000, guid: 150f018ac3b6d5b42a5880291ae1bcd7, type: 3}
+  m_Shader: {fileID: 4800000, guid: 04ddfe3a4cd42a8478e2167020eeb921, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -36,13 +36,16 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints:
+    - _DstBlend: 6
     - _RainbowOutline: 0
+    - _SrcBlend: 1
     m_Floats:
     - _AlphaToMask: 0
     - _AnimationSpeed: 10
     - _Cull: 2
     - _CutoffHeight: 0
     - _CycleSpeed: 1
+    - _Displacement: 0.3915658
     - _EdgeThickness: 0.02
     - _Frequency: 10
     - _FresnelPower: 3.7
@@ -54,7 +57,14 @@ Material:
     - _OutlineThickness: 0.05
     - _Scale: 1
     - _Speed: 0.5
+    - _TessellationAmount: 1
+    - _TessellationFadeEnd: 50
+    - _TessellationFadeStart: 25
     - _Threshold: 0.206
+    - _UPan: 0.4964393
+    - _VPan: 0.2364805
+    - _node_29: 18.04512
+    - _node_33: 5
     m_Colors:
     - _AmbientLighting: {r: 1, g: 1, b: 1, a: 1}
     - _BaseColor: {r: 1, g: 0.7529412, b: 0.6901961, a: 1}

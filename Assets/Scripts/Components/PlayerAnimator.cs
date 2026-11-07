@@ -13,7 +13,7 @@ namespace Game.Components
         private const string IsGrounded = "IsGrounded";
         private const string IsCrouching = "IsCrouching";
 
-        [SerializeField] private float _currSprintMulti = 0;
+        [SerializeField] private float _currSprintMulti = 1;
 
         private Animator _animator;
         private IPlayerLocomotion _locomotion;

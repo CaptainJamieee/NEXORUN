@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Twist
+  m_Shader: {fileID: 4800000, guid: 04ddfe3a4cd42a8478e2167020eeb921, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseTexture:
+        m_Texture: {fileID: 2800000, guid: 360f34ee8beb4774999cb2b9ba253aae, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints:
+    - _DstBlend: 5
+    - _SrcBlend: 1
+    m_Floats:
+    - _Displacement: 0.79
+    - _Speed: 1
+    - _TessellationAmount: 33.7
+    - _TessellationFadeEnd: 351.5
+    - _TessellationFadeStart: 50.4
+    - _UPan: 0.374
+    - _VPan: 0.487
+    - _node_29: 18.04512
+    - _node_33: 5
+    m_Colors: []
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

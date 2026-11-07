@@ -36,6 +36,8 @@ namespace Game.Components
             if (HasGrace) return;
         
             var type = ClassifyCollision(other);
+            if (type == CollisionType.None) return;
+
             HandleCollision(collidable, type);
         }
 
@@ -53,17 +55,20 @@ namespace Game.Components
         }
 
         private void HandleCollision(ICollidable collidable, CollisionType type)
-        {
+        {   
+            if (collidable.GetForcedColType(out var forcedType) != CollisionType.None)
+            {
+                type = forcedType;
+            }
+    
             var response = collidable.GetResponse(type);
 
             switch (response)
             {   
                 case CollisionResponse.Ignore:
-                    Debug.Log("Ignore");
                     OnHitIgnore?.Invoke(type);
                     return;
                 case CollisionResponse.Stumble:
-                    Debug.Log("Stumble");
 
                     _graceTimer.Reset();
                     _graceTimer.Start();
@@ -71,7 +76,7 @@ namespace Game.Components
                     OnHitStumble?.Invoke(type);
                     return;
                 case CollisionResponse.Fatal:
-                    Debug.Log("Fatal");
+
                     OnHitFatal?.Invoke(type);
                     return;
                 default:

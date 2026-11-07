@@ -38,6 +38,7 @@ namespace Game.Components
         {
             ChangeCutoff(-1.15f);
             SetRainbow(false);
+            ChangeAllEdgeColor(_baseColor, 0);
         }
 
         private void OnEnable()
@@ -107,6 +108,21 @@ namespace Game.Components
             TweenCutoff(-1.15f, duration);
         }
 
+        private void ChangeAllEdgeColor(Color color, float duration = 0.1f)
+        {
+            foreach (var r in _renderers)
+            {
+                var mat = r.sharedMaterial;
+            
+                ChangeEdgeColor(mat, color, duration);
+            }
+        }
+
+        private void ChangeEdgeColor(Material mat, Color color, float duration = 0.1f)
+        {
+            mat.DOColor(color, EdgeColor, duration);
+        }
+
         private void OnDamage()
         {   
             foreach (var r in _renderers)
@@ -118,7 +134,7 @@ namespace Game.Components
                 
                 _cutoffTween?.Kill();
                 seq?.Restart();
-                mat.DOColor(_stunColor, EdgeColor, 0.1f);
+                ChangeEdgeColor(mat, _stunColor);
             }
         }
 
@@ -135,12 +151,7 @@ namespace Game.Components
 
         private void OnStunEnd()
         {
-            foreach (var r in _renderers)
-            {
-                var mat = r.sharedMaterial;
-            
-                mat.DOColor(_baseColor, EdgeColor, 0.1f);
-            }
+            ChangeAllEdgeColor(_baseColor);
         }
 
         private void OnDeath(CollisionType type)
