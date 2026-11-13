@@ -15,6 +15,8 @@ public class GameLifetimeScope : LifetimeScope
     [SerializeField] private PlayerManager _playerManager;
     [SerializeField] private SectionConfig _sectionConfig;
     [SerializeField] private PlayerConfig _playerConfig;
+    [SerializeField] private VFXConfig _VFXConfig;
+    [SerializeField] private InputConfig _inputConfig;
     [SerializeField] private Section _firstSection;
 
 
@@ -27,12 +29,15 @@ public class GameLifetimeScope : LifetimeScope
         // Entry points
         builder.RegisterEntryPoint<KeyboardInputHandler>(Lifetime.Scoped).As<IInputHandler>();
         builder.RegisterEntryPoint<SectionManager>(Lifetime.Scoped);
+        builder.RegisterEntryPoint<VFXManager>(Lifetime.Scoped).As<IVFXManager>();
 
         // Instances
         builder.RegisterInstance(_playerLoco).As<IPlayerLocomotion>();
         builder.RegisterInstance(_playerManager).As<IPlayerFlags, IPlayerNotification>();
         builder.RegisterInstance(_sectionConfig);
-        builder.RegisterInstance(_playerConfig);  
+        builder.RegisterInstance(_playerConfig);
+        builder.RegisterInstance(_VFXConfig);  
+        builder.RegisterInstance(_inputConfig);
         builder.RegisterInstance(_firstSection).As<ISection>();
     }
 }

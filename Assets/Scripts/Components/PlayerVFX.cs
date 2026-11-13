@@ -10,10 +10,10 @@ namespace Game.Components
 {   
     public class PlayerVFX : MonoBehaviour
     {
-        [SerializeField] private List<Renderer> _renderers;
+        [SerializeField] private List<SkinnedMeshRenderer> _renderers;
         
         // TWEENS
-        private Dictionary<Renderer, Sequence> _damagedSequences = new();
+        private Dictionary<SkinnedMeshRenderer, Sequence> _damagedSequences = new();
         private Tween _cutoffTween;
 
         // KEYWORDS & PROPERTIES
@@ -21,24 +21,37 @@ namespace Game.Components
         private const string CutoffHeight = "_CutoffHeight";
         private const string EdgeColor = "_EdgeColor";
 
+        [Header("Colors")]
         [SerializeField] [ColorUsage(true, true)] private Color _baseColor = new(1, 1, 1, 0);
         [SerializeField] [ColorUsage(true, true)] private Color _stunColor = new(1, 1, 1, 0);
 
+        [Header("Afterimage")]
+        [SerializeField] private bool _isSwitchingLanes = false;
+        [SerializeField] private float _snapshotDistance = 0.5f;
+        private Vector3 _lastSpawnPosition;
+
+        private Transform _transform;
         private IPlayerNotification _notification;
+        private IPlayerLocomotion _locomotion;
         private IGameManager _game;
+        private IVFXManager _vfx;
         
         [Inject]
-        public void Construct(IPlayerNotification notification, IGameManager game)
+        public void Construct(IPlayerNotification notification, IGameManager game, IVFXManager vfx)
         {
             _notification = notification ?? throw new NullReferenceException("notification");
             _game = game ?? throw new NullReferenceException("game");
+            _vfx = vfx ?? throw new NullReferenceException("vfx");
         }
 
         private void Awake()
         {
             ChangeCutoff(-1.15f);
-            SetRainbow(false);
+            SetRainbow(true);
             ChangeAllEdgeColor(_baseColor, 0);
+
+            _locomotion = GetComponent<IPlayerLocomotion>();
+            _transform = transform;
         }
 
         private void OnEnable()
@@ -47,7 +60,36 @@ namespace Game.Components
             _notification.OnRecovered += OnRecovered;
             _notification.OnStunEnd += OnStunEnd;
             _notification.OnDeath += OnDeath;
+
             _game.OnStateChanged += OnStateChanged;
+
+            _locomotion.OnLaneSwitchBegin += OnLaneSwitchBegin;
+            _locomotion.OnLaneSwitchEnd += OnLaneSwitchEnd;
+        }
+
+        private void OnDisable()
+        {
+            _notification.OnStumble -= OnDamage;
+            _notification.OnRecovered -= OnRecovered;
+            _notification.OnStunEnd -= OnStunEnd;
+            _notification.OnDeath -= OnDeath;
+
+            _game.OnStateChanged -= OnStateChanged;
+
+            _locomotion.OnLaneSwitchBegin -= OnLaneSwitchBegin;
+            _locomotion.OnLaneSwitchEnd -= OnLaneSwitchEnd;
+        }
+
+        private void Update()
+        {
+            if (_isSwitchingLanes &&
+                Vector3.Distance(_lastSpawnPosition, _transform.position) >= _snapshotDistance)
+            {
+                foreach (var renderer in _renderers)
+                    _vfx.SpawnAfterimage(renderer, _transform.position);
+
+                _lastSpawnPosition = _transform.position;
+            }
         }
 
         [ExecuteInEditMode]
@@ -172,6 +214,12 @@ namespace Game.Components
                 Assimilate();
             }
         }
+
+        private void OnLaneSwitchBegin()
+            => _isSwitchingLanes = true;
+
+        private void OnLaneSwitchEnd()
+            => _isSwitchingLanes = false;
 
         Sequence CreateOnDamageSequence(Material mat)
         {

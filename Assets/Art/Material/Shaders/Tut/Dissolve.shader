@@ -640,5 +640,5 @@ Shader "Tut/Dissolve"
         }
     }
 
-    CustomEditor "Tut.Editor.DissolveShaderGUI"
+    //CustomEditor "Tut.Editor.DissolveShaderGUI"
 }

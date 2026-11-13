@@ -37,8 +37,6 @@ namespace Game.Components
             _locomotion.OnCrouchBegin += OnCrouchBegin;
             _locomotion.OnCrouchEnd += OnCrouchEnd;
             _locomotion.OnIsGroundedChanged += OnGroundedChanged;
-            _locomotion.OnLaneSwitchBegin += OnLaneSwitchBegan;
-            _locomotion.OnLaneSwitchEnd += OnLaneSwitchEnd;
             _game.OnStateChanged += OnStateChanged;
         }
 
@@ -48,8 +46,6 @@ namespace Game.Components
             _locomotion.OnCrouchEnd -= OnCrouchEnd;
             _locomotion.OnIsGroundedChanged -= OnGroundedChanged;
             _game.OnStateChanged -= OnStateChanged;
-            _locomotion.OnLaneSwitchBegin -= OnLaneSwitchBegan;
-            _locomotion.OnLaneSwitchEnd -= OnLaneSwitchEnd;
         }
 
         private void OnStateChanged(GameState oldState, GameState newState)
@@ -72,16 +68,6 @@ namespace Game.Components
         private void OnCrouchEnd()
         {
             _animator.SetBool(IsCrouching, false);
-        }
-
-        private void OnLaneSwitchEnd()
-        {
-            //_animator.SetFloat(SprintMulti, _currSprintMulti = 1f);
-        }
-
-        private void OnLaneSwitchBegan()
-        {
-            //_animator.SetFloat(SprintMulti, _currSprintMulti = 0.3f);
         }
     }
 }

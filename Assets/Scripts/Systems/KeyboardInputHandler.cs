@@ -22,10 +22,10 @@ namespace Game.Systems
 
         public void Start()
         {
-            _actions.Movement.Up.performed += MoveUp;
-            _actions.Movement.Left.performed += MoveLeft;
-            _actions.Movement.Down.performed += MoveDown;
-            _actions.Movement.Right.performed += MoveRight;
+            _actions.Keyboard.Up.performed += MoveUp;
+            _actions.Keyboard.Left.performed += MoveLeft;
+            _actions.Keyboard.Down.performed += MoveDown;
+            _actions.Keyboard.Right.performed += MoveRight;
             
             _actions.Enable();
         }

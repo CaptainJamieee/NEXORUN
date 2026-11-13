@@ -24,16 +24,16 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BaseTexture:
-        m_Texture: {fileID: 2800000, guid: 360f34ee8beb4774999cb2b9ba253aae, type: 3}
+        m_Texture: {fileID: 2800000, guid: b0619c56f13e91b408f2bab2e071b27e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints:
     - _DstBlend: 5
     - _SrcBlend: 1
     m_Floats:
-    - _Displacement: 0.79
-    - _Speed: 1
-    - _TessellationAmount: 33.7
+    - _Displacement: 0.78
+    - _Speed: 1.38
+    - _TessellationAmount: 46
     - _TessellationFadeEnd: 351.5
     - _TessellationFadeStart: 50.4
     - _UPan: 0.374

@@ -68,7 +68,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9875a245ac49007498213638a307faa1, type: 2}
+  - {fileID: 2100000, guid: 8e9d993cc92dd5d49ad8a2fe64720684, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -106,6 +106,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
   _centerHit: 2
   _sideHit: 0
+  _forceCollisionType: 0
 --- !u!64 &5787608746369180595
 MeshCollider:
   m_ObjectHideFlags: 0

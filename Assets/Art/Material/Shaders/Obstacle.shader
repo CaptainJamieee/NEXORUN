@@ -3,10 +3,6 @@ Shader "Obstacle"
     Properties 
     {
         [HDR] _BaseColor("Base Color", Color) = (1, 1, 1, 1)
-
-        _NoiseScale("Noise Scale", Float) = 150
-        _NoiseStrength("Noise Strength", Range(0.0, 10.0)) = 0.5
-        _CycleSpeed("Cycle Speed", Range(0.0, 10.0)) = 1.0
     }
     SubShader 
     {
@@ -19,7 +15,7 @@ Shader "Obstacle"
 
         Pass
         {   
-            Cull Front
+            Cull Back
 
             Tags
             {
@@ -40,47 +36,36 @@ Shader "Obstacle"
                 float _CycleSpeed;
             CBUFFER_END
 
-            struct appdata
+            struct Attributes
             {
                 float4 positionOS : POSITION; 
                 float2 uv : TEXCOORD0;
             };
 
-            struct v2f
+            struct Varyings
             {   
                 float4 positionCS : SV_POSITION;
                 float2 uv : TEXCOORD0;
                 float4 positionOS : TEXCOORD1;
             };
 
-            v2f vert(appdata v) 
+            Varyings vert(Attributes IN) 
             {
-                v2f o = (v2f)0;
+                Varyings OUT = (Varyings)0;
 
-                o.positionCS = TransformObjectToHClip(v.positionOS.xyz);
-                o.positionOS = v.positionOS;
-                o.uv = v.uv;
+                OUT.positionCS = TransformObjectToHClip(IN.positionOS.xyz);
+                OUT.positionOS = IN.positionOS;
+                OUT.uv = IN.uv;
 
-                return o;
+                return OUT;
             }
 
-            float4 frag(v2f i) : SV_TARGET
+            sampler2D _OutlineSource;
+
+            float4 frag(Varyings IN) : SV_TARGET
             {
-                float noise = (
-                    perlinNoise(
-                        i.uv,
-                        _NoiseScale,
-                        _Time.y * _CycleSpeed
-                    ) - 0.5
-                ) * _NoiseStrength;
-
-                float height = i.positionOS.y + noise;
-                        
-                clip(noise);
-
                 return _BaseColor;
             }
-            
 
             ENDHLSL
         }

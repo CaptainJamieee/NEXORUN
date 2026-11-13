@@ -48,6 +48,8 @@ namespace Game.Components
             Vector3 center = _collider.bounds.center;
             float shrink = 0.1f;
 
+            if (max.y < center.y - _collider.bounds.extents.y) return CollisionType.None;
+            
             bool aligned = center.x - shrink > min.x &&
                 center.x + shrink < max.x;
 

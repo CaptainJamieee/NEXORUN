@@ -60,7 +60,7 @@ namespace Game.Systems
             _currentSection.OnLoadNewTriggered -= LoadNewSection;
             _previousSection = _currentSection;
             
-            var section = _factory.SpawnSection("base", new(-20, -20, -20));
+            var section = _factory.SpawnSection("movtest", new(-20, -20, -20));
             Vector3 targetEntryWorldPos = _currentSection.ExitWorldPosition;
             Vector3 entryOffsetWorld = section.EntryLocalOffset;
             section.Position = targetEntryWorldPos - entryOffsetWorld;
@@ -68,7 +68,6 @@ namespace Game.Systems
             _currentSection = section; 
             _currentSection.OnLoadNewTriggered += LoadNewSection;
             _currentSection.OnUnloadPrevTriggered += UnloadPreviousSection;
-
         }
     }
 }

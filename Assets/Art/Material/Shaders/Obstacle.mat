@@ -26,11 +26,11 @@ Material:
     m_Ints: []
     m_Floats:
     - _CycleSpeed: 10
-    - _NoiseScale: -28.18
+    - _NoiseScale: 458.8
     - _NoiseStrength: 10
     - _OutlineThickness: 0.1
     m_Colors:
-    - _BaseColor: {r: 0.0911573, g: 14.244519, b: 28.98997, a: 1}
+    - _BaseColor: {r: 2.7954395, g: 2.7954395, b: 2.7954395, a: 1}
     - _OutlineColor: {r: 1, g: 0, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

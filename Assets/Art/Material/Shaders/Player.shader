@@ -105,15 +105,6 @@ Shader "Player"
                 return o;
             }
 
-            float3 Rainbow(float t)
-            {
-                float3 phase = float3(0.0, 0.666667, 0.333333);
-
-                return saturate(
-                    abs(frac(t + phase) * 6.0 - 3.0) - 1.0
-                );
-            }
-
             float4 frag(v2f i) : SV_Target
             {
                 // Lighting
@@ -204,6 +195,7 @@ Shader "Player"
                 float _Threshold;
                 float4 _OutlineColor;
                 float _OutlineThickness;
+                float _Cutoff;
 
                 float _Speed;
                 float _Scale;
@@ -266,8 +258,8 @@ Shader "Player"
                         - _Time.y * _Speed;
 
                 float3 color = Rainbow(t);
-
-                final = float4(color + float3(0.1,0.1,0.1), 1.0);
+                
+                final = float4(color * 2.5, 1);
 #else
                 final = _OutlineColor;
 #endif          
