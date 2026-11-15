@@ -21,7 +21,9 @@ public class GameLifetimeScope : LifetimeScope
 
 
     protected override void Configure(IContainerBuilder builder)
-    {
+    {   
+        Application.targetFrameRate = 60; // TARGET // PC: 120FPS, MOBILE: 60FPS
+
         builder.Register<GameplayActions>(Lifetime.Singleton);
         builder.Register<SectionFactory>(Lifetime.Singleton).As<ISectionFactory>();
         builder.Register<GameManager>(Lifetime.Singleton).As<IGameManager>();

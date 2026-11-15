@@ -180,13 +180,11 @@ namespace Game.Components
                 return;
 
             float delta = Time.deltaTime;
-            if (delta <= 0f)
-                return;
 
             UpdateGroundSurfaceMotion(delta);
 
             // Work out the complete displacement first and call CharacterController.Move only once.
-            float verticalDisplacement = CalculateVerticalDisplacement(delta, out bool groundProbeIsClose);
+            float verticalDisplacement = CalculateVerticalDisplacement(delta, out _);
             float horizontalDisplacement = _laneX - _transform.position.x;
 
             Vector3 displacement = new(horizontalDisplacement, verticalDisplacement, 0f);
@@ -195,6 +193,8 @@ namespace Game.Components
             if ((collisionFlags & CollisionFlags.Above) != 0 && VertVelocity > 0f)
                 VertVelocity = 0f;
 
+            TryGetGroundCorrection(delta, out float _, out bool groundProbeIsClose);
+            
             UpdateGroundedState(collisionFlags, groundProbeIsClose, delta);
             UpdateCrouchState(delta);
         }
@@ -320,7 +320,7 @@ namespace Game.Components
             groundProbeIsClose = false;
 
             if (VertVelocity <= 0f && TryGetGroundCorrection(delta, out float groundCorrection, out groundProbeIsClose))
-            {
+            {   
                 VertVelocity = _groundStickVelocity > 0f ? -_groundStickVelocity : 0f;
                 return groundCorrection + (VertVelocity * delta);
             }
@@ -328,7 +328,7 @@ namespace Game.Components
             if (ApplyGravity)
                 VertVelocity -= Gravity * delta;
 
-            return (VertVelocity * delta) + _groundSurfaceDeltaY * 0.5f;
+            return (VertVelocity * delta) + _groundSurfaceDeltaY;
         }
 
         private bool TryGetGroundCorrection(float delta, out float correction, out bool isCloseEnoughToBeGrounded)
@@ -364,8 +364,6 @@ namespace Game.Components
             if (verticalDifference > _groundSnapDistance || verticalDifference < -_maxGroundPenetration)
                 return false;
 
-            // Rate-limit the correction. This is the smoothing that the original script
-            // calculated but never actually used.
             correction = Mathf.MoveTowards(0f, verticalDifference, _groundSnapSpeed * delta);
             isCloseEnoughToBeGrounded = Mathf.Abs(verticalDifference) <= _groundedProbeDistance;
             return true;
@@ -374,7 +372,6 @@ namespace Game.Components
         private void UpdateGroundedState(CollisionFlags collisionFlags, bool groundProbeIsClose, float delta)
         {
             bool groundedNow = (collisionFlags & CollisionFlags.Below) != 0
-                || _char.isGrounded
                 || groundProbeIsClose;
 
             // A positive vertical velocity means the player is jumping, not grounded.
@@ -414,9 +411,8 @@ namespace Game.Components
         }
 
         private Vector3 GetCharacterBottom()
-        {
-            Vector3 localBottom = _char.center - Vector3.up * (_char.height * 0.5f);
-            return _transform.TransformPoint(localBottom);
+        {   
+            return _char.bounds.min;
         }
 
         private void UpdateGroundSurfaceMotion(float delta)

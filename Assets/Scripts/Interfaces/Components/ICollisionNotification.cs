@@ -7,6 +7,5 @@ namespace Game.Core.Abstractions
     {
         event Action<CollisionType> OnHitStumble;
         event Action<CollisionType> OnHitFatal;
-        event Action<CollisionType> OnHitIgnore;
     }
 }

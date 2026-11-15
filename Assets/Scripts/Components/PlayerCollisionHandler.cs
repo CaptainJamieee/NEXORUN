@@ -13,7 +13,6 @@ namespace Game.Components
 
         public event Action<CollisionType> OnHitStumble;
         public event Action<CollisionType> OnHitFatal;
-        public event Action<CollisionType> OnHitIgnore;
 
         private CountdownTimer _graceTimer;
         private float _graceDuration = 0.35f;
@@ -35,54 +34,21 @@ namespace Game.Components
             if (!other.TryGetComponent(out ICollidable collidable)) return;
             if (HasGrace) return;
         
-            var type = ClassifyCollision(other);
-            if (type == CollisionType.None) return;
+            var type = collidable.GetCollisionType();
 
-            HandleCollision(collidable, type);
-        }
-
-        private CollisionType ClassifyCollision(Collider other)
-        {
-            Vector3 min = other.bounds.min;
-            Vector3 max = other.bounds.max;
-            Vector3 center = _collider.bounds.center;
-            float shrink = 0.1f;
-
-            if (max.y < center.y - _collider.bounds.extents.y) return CollisionType.None;
-            
-            bool aligned = center.x - shrink > min.x &&
-                center.x + shrink < max.x;
-
-            return aligned ? CollisionType.Center : CollisionType.Side;
-        }
-
-        private void HandleCollision(ICollidable collidable, CollisionType type)
-        {   
-            if (collidable.GetForcedColType(out var forcedType) != CollisionType.None)
+            switch (collidable.GetResponse())
             {
-                type = forcedType;
-            }
-    
-            var response = collidable.GetResponse(type);
-
-            switch (response)
-            {   
-                case CollisionResponse.Ignore:
-                    OnHitIgnore?.Invoke(type);
-                    return;
                 case CollisionResponse.Stumble:
-
-                    _graceTimer.Reset();
-                    _graceTimer.Start();
-                    
                     OnHitStumble?.Invoke(type);
-                    return;
-                case CollisionResponse.Fatal:
 
+                    _graceTimer.Reset(_graceDuration);
+                    _graceTimer.Start();
+                    break;
+                case CollisionResponse.Fatal:
                     OnHitFatal?.Invoke(type);
-                    return;
+                    break;
                 default:
-                    return;
+                    break;
             }
         }
     }

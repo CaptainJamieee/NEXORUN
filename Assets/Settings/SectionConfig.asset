@@ -17,3 +17,5 @@ MonoBehaviour:
     value: {fileID: 4604094110415799708, guid: cddd8ac7a0d96b44d85b0e6f2709fbca, type: 3}
   - key: test
     value: {fileID: 4604094110415799708, guid: 9cedf47b5575029459fa1f54259ddfc9, type: 3}
+  - key: movtest
+    value: {fileID: 4604094110415799708, guid: 6b348285c7acd3c448c89893540aafb1, type: 3}

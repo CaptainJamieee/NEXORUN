@@ -1,5 +1,39 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1098078854772378920
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3291066067290812150}
+  m_Layer: 0
+  m_Name: Hitboxes
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3291066067290812150
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1098078854772378920}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 8870868294031379250}
+  - {fileID: 2045529054945510004}
+  - {fileID: 1135082883080148284}
+  m_Father: {fileID: 5717425498592077120}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4288188485840921744
 GameObject:
   m_ObjectHideFlags: 0
@@ -10,9 +44,9 @@ GameObject:
   m_Component:
   - component: {fileID: 2045529054945510004}
   - component: {fileID: 6326914149081517032}
-  - component: {fileID: 2985057727151599188}
+  - component: {fileID: 7667646843821926769}
   m_Layer: 0
-  m_Name: Collider_Left
+  m_Name: Stumble
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -31,7 +65,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 5717425498592077120}
+  m_Father: {fileID: 3291066067290812150}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &6326914149081517032
 BoxCollider:
@@ -48,13 +82,13 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.3, y: 1, z: 0.3}
   m_Center: {x: -0.87, y: -0.15, z: 0}
---- !u!114 &2985057727151599188
+--- !u!114 &7667646843821926769
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -63,12 +97,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 4288188485840921744}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 0
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
 --- !u!1 &5667521416411348036
 GameObject:
   m_ObjectHideFlags: 0
@@ -79,9 +111,9 @@ GameObject:
   m_Component:
   - component: {fileID: 1135082883080148284}
   - component: {fileID: 3632948665178711621}
-  - component: {fileID: 1765892168347558923}
+  - component: {fileID: 9136049974753035157}
   m_Layer: 0
-  m_Name: Collider_Right
+  m_Name: Stumble
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -100,7 +132,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 5717425498592077120}
+  m_Father: {fileID: 3291066067290812150}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &3632948665178711621
 BoxCollider:
@@ -117,13 +149,13 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 0.3, y: 1, z: 0.3}
   m_Center: {x: 0.87, y: -0.15, z: 0}
---- !u!114 &1765892168347558923
+--- !u!114 &9136049974753035157
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -132,12 +164,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 5667521416411348036}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 0
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
 --- !u!1 &7594337060200023122
 GameObject:
   m_ObjectHideFlags: 0
@@ -148,9 +178,9 @@ GameObject:
   m_Component:
   - component: {fileID: 8870868294031379250}
   - component: {fileID: 7360985201082015112}
-  - component: {fileID: 7883169917400280640}
+  - component: {fileID: 4365938914149315298}
   m_Layer: 0
-  m_Name: Collider_Top
+  m_Name: Stumble
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -169,7 +199,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 5717425498592077120}
+  m_Father: {fileID: 3291066067290812150}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!65 &7360985201082015112
 BoxCollider:
@@ -192,7 +222,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2, y: 1.7050351, z: 0.4}
   m_Center: {x: 0, y: 1.0025177, z: 0}
---- !u!114 &7883169917400280640
+--- !u!114 &4365938914149315298
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -201,12 +231,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 7594337060200023122}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 0
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
 --- !u!1001 &5247495451848606379
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -280,13 +308,7 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7ddcdc9bd006b434ab3780884a288b06, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 8870868294031379250}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7ddcdc9bd006b434ab3780884a288b06, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2045529054945510004}
-    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7ddcdc9bd006b434ab3780884a288b06, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1135082883080148284}
+      addedObject: {fileID: 3291066067290812150}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 7ddcdc9bd006b434ab3780884a288b06, type: 3}
 --- !u!4 &5717425498592077120 stripped

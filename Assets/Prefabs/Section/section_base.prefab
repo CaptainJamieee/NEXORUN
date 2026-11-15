@@ -411,7 +411,7 @@ GameObject:
   - component: {fileID: 3146549917245790893}
   - component: {fileID: 288689253058578555}
   - component: {fileID: 2425488293167745897}
-  - component: {fileID: 756632875762470260}
+  - component: {fileID: 4027698542359194283}
   m_Layer: 0
   m_Name: Cube (8)
   m_TagString: Untagged
@@ -512,7 +512,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &756632875762470260
+--- !u!114 &4027698542359194283
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -521,12 +521,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1691670979768739541}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &2115945197638620284
 GameObject:
   m_ObjectHideFlags: 0
@@ -539,7 +538,7 @@ GameObject:
   - component: {fileID: 4230016515922982585}
   - component: {fileID: 1021222243397584366}
   - component: {fileID: 3583257066192153671}
-  - component: {fileID: 113435538616505829}
+  - component: {fileID: 8015681491836652921}
   m_Layer: 0
   m_Name: Cube (3)
   m_TagString: Untagged
@@ -640,7 +639,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &113435538616505829
+--- !u!114 &8015681491836652921
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -649,12 +648,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2115945197638620284}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &2771703649558535436
 GameObject:
   m_ObjectHideFlags: 0
@@ -667,7 +665,7 @@ GameObject:
   - component: {fileID: 3426241577257970900}
   - component: {fileID: 3495711647426744412}
   - component: {fileID: 6218630193865798155}
-  - component: {fileID: 2515169572718711548}
+  - component: {fileID: 3951307612011380036}
   m_Layer: 0
   m_Name: Cube (5)
   m_TagString: Untagged
@@ -768,7 +766,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &2515169572718711548
+--- !u!114 &3951307612011380036
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -777,12 +775,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2771703649558535436}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &4064685376495651390
 GameObject:
   m_ObjectHideFlags: 0
@@ -795,7 +792,7 @@ GameObject:
   - component: {fileID: 7335260929709742037}
   - component: {fileID: 6729915089304316314}
   - component: {fileID: 2965056685969211269}
-  - component: {fileID: 3128486325983783496}
+  - component: {fileID: 8352598277223376837}
   m_Layer: 0
   m_Name: Cube (12)
   m_TagString: Untagged
@@ -896,7 +893,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &3128486325983783496
+--- !u!114 &8352598277223376837
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -905,12 +902,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4064685376495651390}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &4478367818120298506
 GameObject:
   m_ObjectHideFlags: 0
@@ -923,7 +919,7 @@ GameObject:
   - component: {fileID: 2720361389519841914}
   - component: {fileID: 626595708792071735}
   - component: {fileID: 6842962552556352089}
-  - component: {fileID: 1929705202027742568}
+  - component: {fileID: 1178799306535013326}
   m_Layer: 0
   m_Name: Cube (7)
   m_TagString: Untagged
@@ -1024,7 +1020,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &1929705202027742568
+--- !u!114 &1178799306535013326
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1033,12 +1029,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 4478367818120298506}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &5096017408431453783
 GameObject:
   m_ObjectHideFlags: 0
@@ -1051,7 +1046,7 @@ GameObject:
   - component: {fileID: 6979165221695955419}
   - component: {fileID: 5061565064933095555}
   - component: {fileID: 697542239406852907}
-  - component: {fileID: 6071495279114623521}
+  - component: {fileID: 5134536459348420133}
   m_Layer: 0
   m_Name: Cube (4)
   m_TagString: Untagged
@@ -1152,7 +1147,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &6071495279114623521
+--- !u!114 &5134536459348420133
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1161,12 +1156,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5096017408431453783}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &5907619662358176967
 GameObject:
   m_ObjectHideFlags: 0
@@ -1179,7 +1173,7 @@ GameObject:
   - component: {fileID: 531573850141282221}
   - component: {fileID: 1902200775658473830}
   - component: {fileID: 7556903522486383094}
-  - component: {fileID: 6846980588289451903}
+  - component: {fileID: 6870330404385821096}
   m_Layer: 0
   m_Name: Cube (9)
   m_TagString: Untagged
@@ -1280,7 +1274,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &6846980588289451903
+--- !u!114 &6870330404385821096
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1289,12 +1283,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5907619662358176967}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &6178907870273896264
 GameObject:
   m_ObjectHideFlags: 0
@@ -1343,7 +1336,7 @@ GameObject:
   - component: {fileID: 989889061731034732}
   - component: {fileID: 7843303809976771760}
   - component: {fileID: 8624677315322621518}
-  - component: {fileID: 6023946825123654054}
+  - component: {fileID: 7319076626292851566}
   m_Layer: 0
   m_Name: Cube (11)
   m_TagString: Untagged
@@ -1444,7 +1437,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &6023946825123654054
+--- !u!114 &7319076626292851566
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1453,12 +1446,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 6629954248369933277}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &7411993753944409377
 GameObject:
   m_ObjectHideFlags: 0
@@ -1471,7 +1463,7 @@ GameObject:
   - component: {fileID: 5706874641776702602}
   - component: {fileID: 2200201574811633336}
   - component: {fileID: 567956958136636966}
-  - component: {fileID: 9012894652514989231}
+  - component: {fileID: 76450606553836271}
   m_Layer: 0
   m_Name: Cube (10)
   m_TagString: Untagged
@@ -1572,7 +1564,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &9012894652514989231
+--- !u!114 &76450606553836271
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1581,12 +1573,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7411993753944409377}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &7472154367686313824
 GameObject:
   m_ObjectHideFlags: 0
@@ -1941,7 +1932,7 @@ GameObject:
   - component: {fileID: 5833092168608740504}
   - component: {fileID: 5925318781233483610}
   - component: {fileID: 7772551326696414956}
-  - component: {fileID: 6830656477779334342}
+  - component: {fileID: 4614453119770851445}
   m_Layer: 0
   m_Name: Cube (6)
   m_TagString: Untagged
@@ -2042,7 +2033,7 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 18, z: 1}
   m_Center: {x: 0, y: 8.5, z: 0}
---- !u!114 &6830656477779334342
+--- !u!114 &4614453119770851445
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2051,12 +2042,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 8957143182849495824}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14a8147e091408543871c6f2ce786b7a, type: 3}
+  m_Script: {fileID: 11500000, guid: b236a676779811d44b4fb06cc07b0b84, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Game::Game.Components.Collidable.Obstacle
-  _centerHit: 0
-  _sideHit: 0
-  _forceCollisionType: 2
+  m_EditorClassIdentifier: Game::Game.Components.Collidable.Hitbox
+  _response: 0
+  _type: 2
 --- !u!1 &9217710942187135945
 GameObject:
   m_ObjectHideFlags: 0
