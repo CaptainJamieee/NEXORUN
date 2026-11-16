@@ -155,14 +155,15 @@ MonoBehaviour:
   - {fileID: 919132148689032697}
   - {fileID: 293190441}
   - {fileID: 1085329299}
+  _firstSection: {fileID: 293190443}
   _playerLoco: {fileID: 5866666021301900602}
-  _playerAnim: {fileID: 5866666021301900606}
   _playerManager: {fileID: 5866666021301900604}
+  _baseCamera: {fileID: 257556533}
   _sectionConfig: {fileID: 11400000, guid: d62a7f70cee910b49ad334be58a29d29, type: 2}
   _playerConfig: {fileID: 11400000, guid: 21ae98c475db5784ebac993b5e376e07, type: 2}
   _VFXConfig: {fileID: 11400000, guid: 91600df7809257848b052ad609b34fb6, type: 2}
   _inputConfig: {fileID: 11400000, guid: 4cfea8786d80c304cb4a3becde4a837b, type: 2}
-  _firstSection: {fileID: 293190443}
+  _editorConfig: {fileID: 11400000, guid: 638a5fb5d5f737440a5496243b4f3765, type: 2}
 --- !u!4 &190267585
 Transform:
   m_ObjectHideFlags: 0

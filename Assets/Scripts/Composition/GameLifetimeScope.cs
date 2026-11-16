@@ -7,39 +7,57 @@ using Game.Components;
 using Game.Configs;
 using Game.Factories;
 using Game;
+using Game.Editor;
+using Unity.Cinemachine;
 
-public class GameLifetimeScope : LifetimeScope
-{   
-    [SerializeField] private PlayerLocomotion _playerLoco;
-    [SerializeField] private PlayerAnimator _playerAnim;
-    [SerializeField] private PlayerManager _playerManager;
-    [SerializeField] private SectionConfig _sectionConfig;
-    [SerializeField] private PlayerConfig _playerConfig;
-    [SerializeField] private VFXConfig _VFXConfig;
-    [SerializeField] private InputConfig _inputConfig;
-    [SerializeField] private Section _firstSection;
-
-
-    protected override void Configure(IContainerBuilder builder)
+namespace Game.Composition
+{
+    public class GameLifetimeScope : LifetimeScope
     {   
-        Application.targetFrameRate = 60; // TARGET // PC: 120FPS, MOBILE: 60FPS
+        [Header("Components")]
+        [SerializeField] private Section _firstSection;
+        [SerializeField] private PlayerLocomotion _playerLoco;
+        [SerializeField] private PlayerManager _playerManager;
+        [SerializeField] private CinemachineCamera _baseCamera;
 
-        builder.Register<GameplayActions>(Lifetime.Singleton);
-        builder.Register<SectionFactory>(Lifetime.Singleton).As<ISectionFactory>();
-        builder.Register<GameManager>(Lifetime.Singleton).As<IGameManager>();
+        [Header("Configs")]
+        [SerializeField] private SectionConfig _sectionConfig;
+        [SerializeField] private PlayerConfig _playerConfig;
+        [SerializeField] private VFXConfig _VFXConfig;
+        [SerializeField] private InputConfig _inputConfig;
+#if UNITY_EDITOR
+        [SerializeField] private EditorConfig _editorConfig;
+#endif
 
-        // Entry points
-        builder.RegisterEntryPoint<KeyboardInputHandler>(Lifetime.Scoped).As<IInputHandler>();
-        builder.RegisterEntryPoint<SectionManager>(Lifetime.Scoped);
-        builder.RegisterEntryPoint<VFXManager>(Lifetime.Scoped).As<IVFXManager>();
+        protected override void Configure(IContainerBuilder builder)
+        {   
+            CoreInstaller.Install(builder, _playerLoco, _playerManager, _sectionConfig, _playerConfig, _VFXConfig, _inputConfig, _firstSection);
 
-        // Instances
-        builder.RegisterInstance(_playerLoco).As<IPlayerLocomotion>();
-        builder.RegisterInstance(_playerManager).As<IPlayerFlags, IPlayerNotification>();
-        builder.RegisterInstance(_sectionConfig);
-        builder.RegisterInstance(_playerConfig);
-        builder.RegisterInstance(_VFXConfig);  
-        builder.RegisterInstance(_inputConfig);
-        builder.RegisterInstance(_firstSection).As<ISection>();
+#if UNITY_EDITOR
+            switch (_editorConfig.platform)
+            {
+                case GamePlatform.Mobile:
+                    Application.targetFrameRate = 60;
+                    _baseCamera.Lens.FieldOfView = 100;
+                    MobileInstaller.Install(builder);
+                    break;
+                case GamePlatform.Desktop:
+                    Application.targetFrameRate = 120;
+                    _baseCamera.Lens.FieldOfView = 80;
+                    DesktopInstaller.Install(builder);
+                    break;
+            }
+
+#elif UNITY_ANDROID || UNITY_IOS
+            Application.targetFrameRate = 60;
+            _baseCamera.Lens.FieldOfView = 100;
+            MobileInstaller.Install(builder);
+#elif UNITY_STANDALONE
+            Application.targetFrameRate = 120;
+            _baseCamera.Lens.FieldOfView = 80;
+            DesktopInstaller.Install(builder);
+#endif
+
+        }
     }
 }

@@ -11,6 +11,7 @@ namespace Game.Core.Abstractions
         event Action OnLaneSwitchEnd;
         event Action OnCrouchBegin;
         event Action OnCrouchEnd;
+        event Action OnCrouchImpulse;
         event Action OnJump;
         event Action OnLanding;
 

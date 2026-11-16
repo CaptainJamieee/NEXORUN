@@ -69,6 +69,7 @@ namespace Game.Components
 
         public event Action OnCrouchBegin;
         public event Action OnCrouchEnd;
+        public event Action OnCrouchImpulse;
         public event Action OnJump;
         public event Action OnLanding;
         public event Action<bool> OnIsGroundedChanged;
@@ -246,6 +247,7 @@ namespace Game.Components
             {
                 // Preserve the original mid-air down-input behaviour as a fast-fall impulse.
                 VertVelocity = Mathf.Min(VertVelocity, 0f) - _airCrouchImpulse;
+                OnCrouchImpulse?.Invoke();
                 return;
             }
 
@@ -571,6 +573,21 @@ namespace Game.Components
 
             return true;
         }
+        #endregion
+
+        #region Roll Movement
+
+        private void OnRollStart()
+        {
+            SetControllerHeight(_crouchHeight);
+        }
+
+        private void OnRollEnd()
+        {
+            if (!IsCrouching)
+                SetControllerHeight(_standingHeight);
+        }
+
         #endregion
 
         #region Event Subscription

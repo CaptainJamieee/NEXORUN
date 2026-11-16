@@ -12,6 +12,7 @@ namespace Game.Components
         private const string SprintMulti = "SprintMulti";
         private const string IsGrounded = "IsGrounded";
         private const string IsCrouching = "IsCrouching";
+        private const string Roll = "Roll";
 
         [SerializeField] private float _currSprintMulti = 1;
 
@@ -36,6 +37,7 @@ namespace Game.Components
         {
             _locomotion.OnCrouchBegin += OnCrouchBegin;
             _locomotion.OnCrouchEnd += OnCrouchEnd;
+            _locomotion.OnCrouchImpulse += OnCrouchImpulse;
             _locomotion.OnIsGroundedChanged += OnGroundedChanged;
             _game.OnStateChanged += OnStateChanged;
         }
@@ -44,6 +46,7 @@ namespace Game.Components
         {
             _locomotion.OnCrouchBegin -= OnCrouchBegin;
             _locomotion.OnCrouchEnd -= OnCrouchEnd;
+            _locomotion.OnCrouchImpulse -= OnCrouchImpulse;
             _locomotion.OnIsGroundedChanged -= OnGroundedChanged;
             _game.OnStateChanged -= OnStateChanged;
         }
@@ -68,6 +71,11 @@ namespace Game.Components
         private void OnCrouchEnd()
         {
             _animator.SetBool(IsCrouching, false);
+        }
+
+        private void OnCrouchImpulse()
+        {
+            _animator.SetTrigger(Roll);
         }
     }
 }
