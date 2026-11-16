@@ -14,7 +14,7 @@ namespace Game.Components
         
         // TWEENS
         private Dictionary<SkinnedMeshRenderer, Sequence> _damagedSequences = new();
-        private Tween _cutoffTween;
+        private List<Tween> _cutoffTweens = new();
 
         // KEYWORDS & PROPERTIES
         private const string RAINBOW_OUTLINE = "_RAINBOW_OUTLINE";
@@ -126,7 +126,7 @@ namespace Game.Components
             {
                 var mat = r.sharedMaterial;
 
-                _cutoffTween = mat.DOFloat(endValue, CutoffHeight, duration);
+                _cutoffTweens.Add(mat.DOFloat(endValue, CutoffHeight, duration));
             }
         }
 
@@ -165,6 +165,14 @@ namespace Game.Components
             mat.DOColor(color, EdgeColor, duration);
         }
 
+        private void KillCutoffTweens()
+        {
+            foreach (var t in _cutoffTweens)
+            {
+                t.Kill();
+            }
+        }
+
         private void OnDamage()
         {   
             foreach (var r in _renderers)
@@ -172,9 +180,9 @@ namespace Game.Components
                 var mat = r.sharedMaterial;
                 
                 if (!_damagedSequences.TryGetValue(r, out var seq))
-                    _damagedSequences[r] = CreateOnDamageSequence(mat);
+                    _damagedSequences[r] = seq = CreateOnDamageSequence(mat);
                 
-                _cutoffTween?.Kill();
+                KillCutoffTweens();
                 seq?.Restart();
                 ChangeEdgeColor(mat, _stunColor);
             }

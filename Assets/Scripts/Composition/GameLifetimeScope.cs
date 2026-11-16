@@ -9,6 +9,7 @@ using Game.Factories;
 using Game;
 using Game.Editor;
 using Unity.Cinemachine;
+using Game.Enums;
 
 namespace Game.Composition
 {
@@ -18,7 +19,12 @@ namespace Game.Composition
         [SerializeField] private Section _firstSection;
         [SerializeField] private PlayerLocomotion _playerLoco;
         [SerializeField] private PlayerManager _playerManager;
+        [SerializeField] private PlayerCollisionHandler _colHandler;
+
+        [Header("Cameras")]
         [SerializeField] private CinemachineCamera _baseCamera;
+        [SerializeField] private CinemachineCamera _testCamera;
+        [SerializeField] private CinemachineBrain _cinBrain;
 
         [Header("Configs")]
         [SerializeField] private SectionConfig _sectionConfig;
@@ -31,7 +37,8 @@ namespace Game.Composition
 
         protected override void Configure(IContainerBuilder builder)
         {   
-            CoreInstaller.Install(builder, _playerLoco, _playerManager, _sectionConfig, _playerConfig, _VFXConfig, _inputConfig, _firstSection);
+            CoreInstaller.Install(builder, _playerLoco, _playerManager, _colHandler, _sectionConfig, _playerConfig, _VFXConfig, _inputConfig, _firstSection, 
+                _cinBrain, new CameraAggregate{baseCamera = _baseCamera, testCamera = _testCamera});
 
 #if UNITY_EDITOR
             switch (_editorConfig.platform)

@@ -19,6 +19,7 @@ namespace Game.Composition
             // Entry points
             builder.RegisterEntryPoint<SectionManager>(Lifetime.Scoped);
             builder.RegisterEntryPoint<VFXManager>(Lifetime.Scoped).As<IVFXManager>();
+            builder.RegisterEntryPoint<CameraManager>(Lifetime.Singleton).As<ICameraManager>();
 
             // Instances
             foreach (var instance in instances)

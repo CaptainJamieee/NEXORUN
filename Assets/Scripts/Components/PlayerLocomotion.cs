@@ -154,8 +154,8 @@ namespace Game.Components
             if (_config == null)
                 throw new NullReferenceException("PlayerLocomotion has not been constructed with PlayerConfig.");
 
-            MoveSpeed = _config.BaseMoveSpeed;
-            JumpHeight = _config.BaseJumpHeight;
+            MoveSpeed = _config.baseMoveSpeed;
+            JumpHeight = _config.baseJumpHeight;
             _laneX = _transform.position.x;
 
             int firstLane = Mathf.Min(_minLane, _maxLane);
