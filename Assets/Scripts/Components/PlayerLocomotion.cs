@@ -21,6 +21,7 @@ namespace Game.Components
         public bool ApplyGravity { get => _applyGravity; private set => _applyGravity = value; }
         public bool IsGrounded => _isGrounded;
         public bool IsCrouching => _isCrouching;
+        public bool IsRolling => _isRolling;
         public float VertVelocity { get => _vertVelocity; private set => _vertVelocity = value; }
         public float Gravity { get => _gravity; private set => _gravity = value; }
 
@@ -55,6 +56,10 @@ namespace Game.Components
         [SerializeField, Min(0f)] private float _minAirborneTime = 0.05f;
 
         [Header("Crouching")]
+        [SerializeField] private bool _isCrouching;
+        [SerializeField] private bool _isRolling;
+        [SerializeField, Min(0f)] private float _crouchCooldown = 1f;
+        [SerializeField, Min(0f)] private float _crouchImpulseCooldown = 1f;
         [SerializeField, Min(0.1f)] private float _crouchDuration = 1f;
         [SerializeField, Min(0.1f)] private float _crouchHeight = 1f;
         [SerializeField, Min(0f)] private float _airCrouchImpulse = 10f;
@@ -82,8 +87,9 @@ namespace Game.Components
         private Tween _movementTween;
         private float _laneX;
 
+        private float _impulseCooldownRemaining;
+        private float _crouchCooldownRemaining;
         private float _crouchTimeRemaining;
-        private bool _isCrouching;
         private bool _crouchEndPending;
 
         private float _airborneTime;
@@ -243,23 +249,23 @@ namespace Game.Components
             if (!CanAcceptInput())
                 return;
 
-            if (!IsGrounded)
+            if (!IsGrounded && _impulseCooldownRemaining <= 0f)
             {
                 // Preserve the original mid-air down-input behaviour as a fast-fall impulse.
                 VertVelocity = Mathf.Min(VertVelocity, 0f) - _airCrouchImpulse;
                 OnCrouchImpulse?.Invoke();
+                _impulseCooldownRemaining = _crouchImpulseCooldown;
                 return;
             }
 
-            if (!_isCrouching)
+            if (!IsCrouching && _crouchCooldownRemaining <= 0f)
             {
                 SetControllerHeight(_crouchHeight);
                 _isCrouching = true;
+                _crouchTimeRemaining = _crouchDuration;
+                _crouchEndPending = false;
                 OnCrouchBegin?.Invoke();
             }
-
-            _crouchTimeRemaining = _crouchDuration;
-            _crouchEndPending = false;
         }
 
         #endregion
@@ -473,9 +479,16 @@ namespace Game.Components
         #region Crouch Shape Management
 
         private void UpdateCrouchState(float delta)
-        {
+        {   
+            if (_impulseCooldownRemaining > 0f && !IsRolling)
+                _impulseCooldownRemaining -= delta;
+
             if (!_isCrouching)
+            {
+                if (_crouchCooldownRemaining > 0f)
+                _crouchCooldownRemaining -= delta;
                 return;
+            }
 
             if (_crouchTimeRemaining > 0f)
             {
@@ -502,6 +515,7 @@ namespace Game.Components
             _isCrouching = false;
             _crouchEndPending = false;
             _crouchTimeRemaining = 0f;
+            _crouchCooldownRemaining = _crouchCooldown;
             OnCrouchEnd?.Invoke();
             return true;
         }
@@ -577,13 +591,18 @@ namespace Game.Components
 
         #region Roll Movement
 
+        // INVOKED BY ANIMATION EVENT ON ROLL ANIM
         private void OnRollStart()
-        {
+        {   
+            _isRolling = true;
             SetControllerHeight(_crouchHeight);
         }
-
+        
+        // INVOKED BY ANIMATION EVENT ON ROLL ANIM
         private void OnRollEnd()
-        {
+        {   
+            _isRolling = false;
+
             if (!IsCrouching)
                 SetControllerHeight(_standingHeight);
         }
