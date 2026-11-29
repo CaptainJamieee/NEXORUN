@@ -1,0 +1,174 @@
+"filename", "language", "XML", "JSON", "Markdown", "UnityUSS", "UnityUXML", "C#", "UnityShader", "HLSL", "HTML", "comment", "blank", "total"
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Afterimage.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 146, 0, 0, 3, 32, 181
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Dither.cginc", "UnityShader", 0, 0, 0, 0, 0, 0, 29, 0, 0, 16, 9, 54
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\DitherTransparency.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 51, 0, 0, 0, 11, 62
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Editor\DissolveShaderGUI.cs", "C#", 0, 0, 0, 0, 0, 103, 0, 0, 0, 0, 18, 121
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Editor\PBRShaderGUI.cs", "C#", 0, 0, 0, 0, 0, 350, 0, 0, 0, 9, 48, 407
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Editor\ShaderGUITypes.cs", "C#", 0, 0, 0, 0, 0, 48, 0, 0, 0, 0, 7, 55
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\NoiseFunctions.hlsl", "HLSL", 0, 0, 0, 0, 0, 0, 0, 76, 0, 3, 20, 99
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Obstacle.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 60, 0, 0, 0, 13, 73
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Outlines\Outlines.hlsl", "HLSL", 0, 0, 0, 0, 0, 0, 0, 52, 0, 0, 7, 59
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Outlines\SelectionOutlineURPRenderFeature.cs", "C#", 0, 0, 0, 0, 0, 91, 0, 0, 0, 20, 21, 132
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Player.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 231, 0, 0, 9, 60, 300
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\AlphaBlendedTransparency.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 56, 0, 0, 0, 12, 68
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\AlphaCutout.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 56, 0, 0, 0, 13, 69
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\BasicLighting.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 245, 0, 0, 5, 75, 325
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\BasicTexturing.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 127, 0, 0, 0, 35, 162
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\Dissolve.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 512, 0, 0, 7, 125, 644
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\HelloShader.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 111, 0, 0, 0, 31, 142
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\PBR.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 382, 0, 0, 6, 101, 489
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\ScrollingTextures.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 57, 0, 0, 0, 11, 68
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\Silhouette.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 53, 0, 0, 0, 12, 65
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\Waves.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 127, 0, 0, 0, 36, 163
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Twist\Twist.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 272, 0, 0, 2, 70, 344
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Wireframe.cginc", "UnityShader", 0, 0, 0, 0, 0, 0, 91, 0, 0, 9, 23, 123
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Wireframe.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 27, 0, 0, 2, 4, 33
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\clipAll.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 46, 0, 0, 0, 9, 55
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\CHANGELOG.md", "Markdown", 0, 0, 40, 0, 0, 0, 0, 0, 0, 0, 15, 55
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Documentation\MANUAL.html", "HTML", 0, 0, 0, 0, 0, 0, 0, 0, 493, 0, 74, 567
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Editor\CastVisualizerEditorWindow.cs", "C#", 0, 0, 0, 0, 0, 184, 0, 0, 0, 1, 32, 217
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Editor\HarmonyLib\Unity.CastVisualizer.Editor.HarmonyLib.asmdef", "JSON", 0, 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Editor\Unity.CastVisualizer.Editor.asmdef", "JSON", 0, 19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 19
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\BaseVisulizer.cs", "C#", 0, 0, 0, 0, 0, 155, 0, 0, 0, 15, 30, 200
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\CastVisualizerManager.cs", "C#", 0, 0, 0, 0, 0, 166, 0, 0, 0, 12, 27, 205
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\Physics2DPatches.cs", "C#", 0, 0, 0, 0, 0, 1405, 0, 0, 0, 50, 165, 1620
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\PhysicsPatches.cs", "C#", 0, 0, 0, 0, 0, 733, 0, 0, 0, 40, 100, 873
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\RenderUtil.cs", "C#", 0, 0, 0, 0, 0, 330, 0, 0, 0, 10, 73, 413
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\Unity.CastVisualizer.Runtime.asmdef", "JSON", 0, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Samples\SampleScenes\Caster.cs", "C#", 0, 0, 0, 0, 0, 587, 0, 0, 0, 18, 69, 674
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Samples\SampleScenes\Unity.CastVisualizer.Samples.SampleScenes.asmdef", "JSON", 0, 19, 0, 0, 0, 0, 0, 0, 0, 0, 0, 19
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Actions\GameplayActions.cs", "C#", 0, 0, 0, 0, 0, 344, 0, 0, 0, 247, 27, 618
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Afterimage.cs", "C#", 0, 0, 0, 0, 0, 84, 0, 0, 0, 0, 19, 103
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\Collidable\Hitbox.cs", "C#", 0, 0, 0, 0, 0, 13, 0, 0, 0, 0, 2, 15
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\Collidable\Pickupable.cs", "C#", 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 3, 11
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\FirstSection.cs", "C#", 0, 0, 0, 0, 0, 37, 0, 0, 0, 0, 10, 47
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerAnimator.cs", "C#", 0, 0, 0, 0, 0, 68, 0, 0, 0, 0, 14, 82
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerCollisionHandler.cs", "C#", 0, 0, 0, 0, 0, 56, 0, 0, 0, 0, 15, 71
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerLocomotion.cs", "C#", 0, 0, 0, 0, 0, 490, 0, 0, 0, 21, 135, 646
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerManager.cs", "C#", 0, 0, 0, 0, 0, 71, 0, 0, 0, 0, 14, 85
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerVFX.cs", "C#", 0, 0, 0, 0, 0, 196, 0, 0, 0, 2, 44, 242
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\Section.cs", "C#", 0, 0, 0, 0, 0, 54, 0, 0, 0, 0, 14, 68
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\Surrounding.cs", "C#", 0, 0, 0, 0, 0, 54, 0, 0, 0, 0, 14, 68
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Composition\GameLifetimeScope.cs", "C#", 0, 0, 0, 0, 0, 61, 0, 0, 0, 0, 7, 68
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Composition\Installers\CoreInstaller.cs", "C#", 0, 0, 0, 0, 0, 29, 0, 0, 0, 3, 3, 35
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Composition\Installers\DesktopInstaller.cs", "C#", 0, 0, 0, 0, 0, 14, 0, 0, 0, 1, 1, 16
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Composition\Installers\MobileInstaller.cs", "C#", 0, 0, 0, 0, 0, 14, 0, 0, 0, 1, 1, 16
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\CameraConfig.cs", "C#", 0, 0, 0, 0, 0, 18, 0, 0, 0, 0, 3, 21
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\Editor\EditorConfig.cs", "C#", 0, 0, 0, 0, 0, 14, 0, 0, 0, 0, 2, 16
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\InputConfig.cs", "C#", 0, 0, 0, 0, 0, 14, 0, 0, 0, 1, 2, 17
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\PlayerConfig.cs", "C#", 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 2, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\SectionConfig.cs", "C#", 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 4, 23
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\SurroundingConfig.cs", "C#", 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 4, 23
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\VFXConfig.cs", "C#", 0, 0, 0, 0, 0, 13, 0, 0, 0, 0, 2, 15
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Editor\Game.Editor.asmdef", "JSON", 0, 22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Editor\PlayerVFXEditor.cs", "C#", 0, 0, 0, 0, 0, 39, 0, 0, 0, 0, 9, 48
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Enums\CameraType.cs", "C#", 0, 0, 0, 0, 0, 14, 0, 0, 0, 0, 2, 16
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Enums\CollisionResponse.cs", "C#", 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 0, 9
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Enums\CollisionType.cs", "C#", 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 0, 9
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Enums\GameState.cs", "C#", 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 0, 10
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Game.asmdef", "JSON", 0, 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\ICollidable.cs", "C#", 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 1, 10
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\ICollisionNotification.cs", "C#", 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 1, 11
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\IPickupable.cs", "C#", 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 1, 7
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\IPlayerFlags.cs", "C#", 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 1, 9
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\IPlayerLocomotion.cs", "C#", 0, 0, 0, 0, 0, 17, 0, 0, 0, 0, 3, 20
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\IPlayerNotification.cs", "C#", 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 1, 13
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\ISection.cs", "C#", 0, 0, 0, 0, 0, 14, 0, 0, 0, 0, 4, 18
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\ISurrounding.cs", "C#", 0, 0, 0, 0, 0, 14, 0, 0, 0, 0, 4, 18
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\ISectionFactory.cs", "C#", 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 1, 9
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\ISurroundingFactory.cs", "C#", 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 1, 9
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\ICameraManager.cs", "C#", 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 2, 11
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\IGameManager.cs", "C#", 0, 0, 0, 0, 0, 15, 0, 0, 0, 0, 3, 18
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\IInputHandler.cs", "C#", 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 1, 13
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\IScoreManager.cs", "C#", 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 2, 11
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\ISectionManager.cs", "C#", 0, 0, 0, 0, 0, 7, 0, 0, 0, 0, 0, 7
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\IVFXManager.cs", "C#", 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 1, 10
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\SectionFactory.cs", "C#", 0, 0, 0, 0, 0, 23, 0, 0, 0, 0, 5, 28
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\SurroundingFactory.cs", "C#", 0, 0, 0, 0, 0, 23, 0, 0, 0, 0, 5, 28
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\CameraManager.cs", "C#", 0, 0, 0, 0, 0, 55, 0, 0, 0, 0, 14, 69
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\GameManager.cs", "C#", 0, 0, 0, 0, 0, 37, 0, 0, 0, 0, 6, 43
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\KeyboardInputHandler.cs", "C#", 0, 0, 0, 0, 0, 48, 0, 0, 0, 0, 10, 58
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\ScoreManager.cs", "C#", 0, 0, 0, 0, 0, 44, 0, 0, 0, 0, 14, 58
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\SectionManager.cs", "C#", 0, 0, 0, 0, 0, 60, 0, 0, 0, 0, 14, 74
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\SurroundingManager.cs", "C#", 0, 0, 0, 0, 0, 60, 0, 0, 0, 0, 14, 74
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\TouchInputHandler.cs", "C#", 0, 0, 0, 0, 0, 69, 0, 0, 0, 0, 13, 82
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\VFXManager.cs", "C#", 0, 0, 0, 0, 0, 64, 0, 0, 0, 1, 18, 83
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\TriggerRelay.cs", "C#", 0, 0, 0, 0, 0, 14, 0, 0, 0, 0, 3, 17
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\UI\GameUI_DEPRECATED.cs", "C#", 0, 0, 0, 0, 0, 47, 0, 0, 0, 2, 11, 60
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\UI\MainUIController.cs", "C#", 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 14, 86
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl", "HLSL", 0, 0, 0, 0, 0, 0, 0, 130, 0, 18, 31, 179
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 113, 0, 0, 2, 31, 146
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 123, 0, 0, 3, 30, 156
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 113, 0, 0, 2, 31, 146
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 253, 0, 0, 4, 70, 327
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF SSD SpaceWarp.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 392, 0, 0, 0, 100, 492
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 253, 0, 0, 4, 65, 322
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF SpaceWarp.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 406, 0, 0, 4, 114, 524
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 198, 0, 0, 10, 51, 259
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 193, 0, 0, 8, 52, 253
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD SpaceWarp.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 383, 0, 0, 5, 98, 486
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 82, 0, 0, 4, 21, 107
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SpaceWarp.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 347, 0, 0, 14, 90, 451
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 290, 0, 0, 15, 84, 389
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 192, 0, 0, 8, 51, 251
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 104, 0, 0, 8, 28, 140
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 123, 0, 0, 4, 33, 160
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 253, 0, 0, 4, 70, 327
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_Sprite.shader", "UnityShader", 0, 0, 0, 0, 0, 0, 111, 0, 0, 0, 21, 132
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMPro.cginc", "UnityShader", 0, 0, 0, 0, 0, 0, 63, 0, 0, 2, 20, 85
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc", "UnityShader", 0, 0, 0, 0, 0, 0, 129, 0, 0, 2, 35, 166
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc", "UnityShader", 0, 0, 0, 0, 0, 0, 62, 0, 0, 6, 13, 81
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc", "UnityShader", 0, 0, 0, 0, 0, 0, 75, 0, 0, 7, 18, 100
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\DOTween.XML", "XML", 3107, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3108
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Editor\DOTweenEditor.XML", "XML", 189, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 190
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTween.Modules.asmdef", "JSON", 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleAudio.cs", "C#", 0, 0, 0, 0, 0, 94, 0, 0, 0, 80, 25, 199
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleEPOOutline.cs", "C#", 0, 0, 0, 0, 0, 109, 0, 0, 0, 18, 20, 147
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModulePhysics.cs", "C#", 0, 0, 0, 0, 0, 137, 0, 0, 0, 60, 20, 217
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModulePhysics2D.cs", "C#", 0, 0, 0, 0, 0, 125, 0, 0, 0, 51, 18, 194
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleSprite.cs", "C#", 0, 0, 0, 0, 0, 63, 0, 0, 0, 17, 14, 94
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs", "C#", 0, 0, 0, 0, 0, 390, 0, 0, 0, 203, 70, 663
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUIToolkit.cs", "C#", 0, 0, 0, 0, 0, 89, 0, 0, 0, 61, 12, 162
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUnityVersion.cs", "C#", 0, 0, 0, 0, 0, 254, 0, 0, 0, 99, 37, 390
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUtils.cs", "C#", 0, 0, 0, 0, 0, 130, 0, 0, 0, 27, 18, 175
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\UI Toolkit\Documents\GameUIDocument.uxml", "UnityUXML", 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 1, 9
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\UI Toolkit\Stylesheets\GameStylesheet.uss", "UnityUSS", 0, 0, 0, 56, 0, 0, 0, 0, 0, 0, 6, 62
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Packages\manifest.json", "JSON", 0, 65, 0, 0, 0, 0, 0, 0, 0, 0, 1, 66
+"c:\Users\j8a8m\Desktop\Project\Project Runner\Packages\packages-lock.json", "JSON", 0, 546, 0, 0, 0, 0, 0, 0, 0, 0, 1, 547
+"c:\Users\j8a8m\Desktop\Project\Project Runner\README.md", "Markdown", 0, 0, 5, 0, 0, 0, 0, 0, 0, 0, 3, 8
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UIElements.xsd", "XML", 37, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 37
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.GraphToolkit.Editor.xsd", "XML", 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.GraphToolkit.ItemLibrary.Editor.xsd", "XML", 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Multiplayer.PlayMode.Editor.xsd", "XML", 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Profiling.Editor.UI.xsd", "XML", 53, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 53
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Profiling.Editor.xsd", "XML", 38, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 38
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Timeline.Foundation.View.xsd", "XML", 69, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 69
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Timeline.Foundation.Widgets.xsd", "XML", 83, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 83
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.UI.Builder.xsd", "XML", 439, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 439
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.UIToolkit.Editor.xsd", "XML", 1119, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1119
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Accessibility.xsd", "XML", 43, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 43
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Animations.AnimationWindow.Widgets.xsd", "XML", 70, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 70
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Audio.UIElements.xsd", "XML", 37, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 37
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Connect.xsd", "XML", 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Experimental.GraphView.xsd", "XML", 30, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Inspector.GraphicsSettingsInspectors.xsd", "XML", 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Inspector.xsd", "XML", 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Overlays.xsd", "XML", 47, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 47
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.PackageManager.UI.Internal.xsd", "XML", 290, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 290
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Rendering.Converter.xsd", "XML", 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Rendering.xsd", "XML", 33, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 33
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Search.xsd", "XML", 15, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 15
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.ShaderGraph.Drawing.xsd", "XML", 41, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 41
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Shaders.xsd", "XML", 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.ShortcutManagement.xsd", "XML", 21, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 21
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Toolbars.xsd", "XML", 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.U2D.Graphics.Profiler.UI.xsd", "XML", 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 20
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.U2D.Profiling.xsd", "XML", 36, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 36
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.UIElements.Debugger.xsd", "XML", 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.UIElements.ProjectSettings.xsd", "XML", 52, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 52
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.UIElements.xsd", "XML", 328, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 328
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.xsd", "XML", 14, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 14
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEngine.Accessibility.xsd", "XML", 22, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEngine.UIElements.xsd", "XML", 1260, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1260
+"c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEngine.xsd", "XML", 48, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 48
+"Total", "-", 7672, 729, 45, 56, 8, 8107, 6937, 258, 493, 1266, 3315, 28886

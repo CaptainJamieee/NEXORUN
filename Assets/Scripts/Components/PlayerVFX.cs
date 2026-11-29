@@ -47,7 +47,7 @@ namespace Game.Components
         private void Awake()
         {
             ChangeCutoff(-1.15f);
-            SetRainbow(true);
+            SetRainbow(false);
             ChangeAllEdgeColor(_baseColor, 0);
 
             _locomotion = GetComponent<IPlayerLocomotion>();
@@ -120,13 +120,13 @@ namespace Game.Components
         }
 
         [ExecuteInEditMode]
-        public void TweenCutoff(float endValue, float duration)
+        public void TweenCutoff(float endValue, float duration, float delay = 0f)
         {
             foreach (var r in _renderers)
             {
                 var mat = r.sharedMaterial;
 
-                _cutoffTweens.Add(mat.DOFloat(endValue, CutoffHeight, duration));
+                _cutoffTweens.Add(mat.DOFloat(endValue, CutoffHeight, duration).SetDelay(delay));
             }
         }
 
@@ -140,14 +140,14 @@ namespace Game.Components
             }
         }
 
-        private void Assimilate(float duration = 1)
+        private void Assimilate(float duration = 1, float delay = 0f)
         {
-            TweenCutoff(1, duration);
+            TweenCutoff(1, duration, delay);
         }
 
-        private void Dissimilate(float duration = 1)
+        private void Dissimilate(float duration = 1, float delay = 0f)
         {
-            TweenCutoff(-1.15f, duration);
+            TweenCutoff(-1.15f, duration, delay);
         }
 
         private void ChangeAllEdgeColor(Color color, float duration = 0.1f)
@@ -219,7 +219,7 @@ namespace Game.Components
         {
             if (oldState == GameState.Inactive && newState == GameState.Playing)
             {
-                Assimilate();
+                Assimilate(1f, 0.5f);
             }
         }
 

@@ -1,0 +1,255 @@
+Date : 2026-11-25 15:12:10
+Directory : c:\Users\j8a8m\Desktop\Project\Project Runner
+Total : 170 files,  24279 codes, 1266 comments, 3307 blanks, all 28852 lines
+
+Languages
++-------------+------------+------------+------------+------------+------------+
+| language    | files      | code       | comment    | blank      | total      |
++-------------+------------+------------+------------+------------+------------+
+| C#          |         75 |      8,081 |      1,070 |      1,337 |     10,488 |
+| XML         |         37 |      7,672 |          0 |          2 |      7,674 |
+| UnityShader |         41 |      6,937 |        175 |      1,808 |      8,920 |
+| JSON        |          9 |        729 |          0 |          3 |        732 |
+| HTML        |          1 |        493 |          0 |         74 |        567 |
+| HLSL        |          3 |        258 |         21 |         58 |        337 |
+| UnityUSS    |          1 |         56 |          0 |          6 |         62 |
+| Markdown    |          2 |         45 |          0 |         18 |         63 |
+| UnityUXML   |          1 |          8 |          0 |          1 |          9 |
++-------------+------------+------------+------------+------------+------------+
+
+Directories
++-------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                                                      | files      | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                                                         |        170 |     24,279 |      1,266 |      3,307 |     28,852 |
+| . (Files)                                                                                                                                 |          1 |          5 |          0 |          3 |          8 |
+| Assets                                                                                                                                    |        132 |     19,287 |      1,266 |      3,302 |     23,855 |
+| Assets\Art                                                                                                                                |         25 |      3,399 |         91 |        803 |      4,293 |
+| Assets\Art\Material                                                                                                                       |         25 |      3,399 |         91 |        803 |      4,293 |
+| Assets\Art\Material\Shaders                                                                                                               |         25 |      3,399 |         91 |        803 |      4,293 |
+| Assets\Art\Material\Shaders (Files)                                                                                                       |          9 |        757 |         42 |        181 |        980 |
+| Assets\Art\Material\Shaders\Editor                                                                                                        |          3 |        501 |          9 |         73 |        583 |
+| Assets\Art\Material\Shaders\Outlines                                                                                                      |          2 |        143 |         20 |         28 |        191 |
+| Assets\Art\Material\Shaders\Tut                                                                                                           |         10 |      1,726 |         18 |        451 |      2,195 |
+| Assets\Art\Material\Shaders\Twist                                                                                                         |          1 |        272 |          2 |         70 |        344 |
+| Assets\CastVisualizer                                                                                                                     |         13 |      4,165 |        146 |        585 |      4,896 |
+| Assets\CastVisualizer (Files)                                                                                                             |          1 |         40 |          0 |         15 |         55 |
+| Assets\CastVisualizer\Documentation                                                                                                       |          1 |        493 |          0 |         74 |        567 |
+| Assets\CastVisualizer\Editor                                                                                                              |          3 |        217 |          1 |         32 |        250 |
+| Assets\CastVisualizer\Editor (Files)                                                                                                      |          2 |        203 |          1 |         32 |        236 |
+| Assets\CastVisualizer\Editor\HarmonyLib                                                                                                   |          1 |         14 |          0 |          0 |         14 |
+| Assets\CastVisualizer\Runtime                                                                                                             |          6 |      2,809 |        127 |        395 |      3,331 |
+| Assets\CastVisualizer\Samples                                                                                                             |          2 |        606 |         18 |         69 |        693 |
+| Assets\CastVisualizer\Samples\SampleScenes                                                                                                |          2 |        606 |         18 |         69 |        693 |
+| Assets\Scripts                                                                                                                            |         57 |      2,581 |        279 |        513 |      3,373 |
+| Assets\Scripts (Files)                                                                                                                    |          5 |        165 |          0 |         32 |        197 |
+| Assets\Scripts\Actions                                                                                                                    |          1 |        344 |        247 |         27 |        618 |
+| Assets\Scripts\Components                                                                                                                 |          9 |      1,028 |         23 |        258 |      1,309 |
+| Assets\Scripts\Components (Files)                                                                                                         |          8 |      1,015 |         23 |        256 |      1,294 |
+| Assets\Scripts\Components\Collidable                                                                                                      |          1 |         13 |          0 |          2 |         15 |
+| Assets\Scripts\Composition                                                                                                                |          4 |        118 |          5 |         12 |        135 |
+| Assets\Scripts\Composition (Files)                                                                                                        |          1 |         61 |          0 |          7 |         68 |
+| Assets\Scripts\Composition\Installers                                                                                                     |          3 |         57 |          5 |          5 |         67 |
+| Assets\Scripts\Configs                                                                                                                    |          7 |        107 |          1 |         19 |        127 |
+| Assets\Scripts\Configs (Files)                                                                                                            |          6 |         93 |          1 |         17 |        111 |
+| Assets\Scripts\Configs\Editor                                                                                                             |          1 |         14 |          0 |          2 |         16 |
+| Assets\Scripts\Editor                                                                                                                     |          2 |         61 |          0 |          9 |         70 |
+| Assets\Scripts\Enums                                                                                                                      |          4 |         42 |          0 |          2 |         44 |
+| Assets\Scripts\Interfaces                                                                                                                 |         15 |        161 |          0 |         26 |        187 |
+| Assets\Scripts\Interfaces (Files)                                                                                                         |          2 |         16 |          0 |          2 |         18 |
+| Assets\Scripts\Interfaces\Components                                                                                                      |          7 |         84 |          0 |         15 |         99 |
+| Assets\Scripts\Interfaces\Systems                                                                                                         |          6 |         61 |          0 |          9 |         70 |
+| Assets\Scripts\Systems                                                                                                                    |          8 |        436 |          1 |        103 |        540 |
+| Assets\Scripts\UI                                                                                                                         |          2 |        119 |          2 |         25 |        146 |
+| Assets\TextMesh Pro                                                                                                                       |         23 |      4,388 |        134 |      1,157 |      5,679 |
+| Assets\TextMesh Pro\Shaders                                                                                                               |         23 |      4,388 |        134 |      1,157 |      5,679 |
+| Assets\Thirdparty                                                                                                                         |         12 |      4,690 |        616 |        237 |      5,543 |
+| Assets\Thirdparty\Plugins                                                                                                                 |         12 |      4,690 |        616 |        237 |      5,543 |
+| Assets\Thirdparty\Plugins\Demigiant                                                                                                       |         12 |      4,690 |        616 |        237 |      5,543 |
+| Assets\Thirdparty\Plugins\Demigiant\DOTween                                                                                               |         12 |      4,690 |        616 |        237 |      5,543 |
+| Assets\Thirdparty\Plugins\Demigiant\DOTween (Files)                                                                                       |          1 |      3,107 |          0 |          1 |      3,108 |
+| Assets\Thirdparty\Plugins\Demigiant\DOTween\Editor                                                                                        |          1 |        189 |          0 |          1 |        190 |
+| Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules                                                                                       |         10 |      1,394 |        616 |        235 |      2,245 |
+| Assets\UI Toolkit                                                                                                                         |          2 |         64 |          0 |          7 |         71 |
+| Assets\UI Toolkit\Documents                                                                                                               |          1 |          8 |          0 |          1 |          9 |
+| Assets\UI Toolkit\Stylesheets                                                                                                             |          1 |         56 |          0 |          6 |         62 |
+| Packages                                                                                                                                  |          2 |        611 |          0 |          2 |        613 |
+| UIElementsSchema                                                                                                                          |         35 |      4,376 |          0 |          0 |      4,376 |
++-------------------------------------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-------------------------------------------------------------------------------------------------------------------------------------------+-------------+------------+------------+------------+------------+
+| filename                                                                                                                                  | language    | code       | comment    | blank      | total      |
++-------------------------------------------------------------------------------------------------------------------------------------------+-------------+------------+------------+------------+------------+
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Afterimage.shader                                               | UnityShader |        146 |          3 |         32 |        181 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Dither.cginc                                                    | UnityShader |         29 |         16 |          9 |         54 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\DitherTransparency.shader                                       | UnityShader |         51 |          0 |         11 |         62 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Editor\DissolveShaderGUI.cs                                     | C#          |        103 |          0 |         18 |        121 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Editor\PBRShaderGUI.cs                                          | C#          |        350 |          9 |         48 |        407 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Editor\ShaderGUITypes.cs                                        | C#          |         48 |          0 |          7 |         55 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\NoiseFunctions.hlsl                                             | HLSL        |         76 |          3 |         20 |         99 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Obstacle.shader                                                 | UnityShader |         60 |          0 |         13 |         73 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Outlines\Outlines.hlsl                                          | HLSL        |         52 |          0 |          7 |         59 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Outlines\SelectionOutlineURPRenderFeature.cs                    | C#          |         91 |         20 |         21 |        132 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Player.shader                                                   | UnityShader |        231 |          9 |         60 |        300 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\AlphaBlendedTransparency.shader                             | UnityShader |         56 |          0 |         12 |         68 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\AlphaCutout.shader                                          | UnityShader |         56 |          0 |         13 |         69 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\BasicLighting.shader                                        | UnityShader |        245 |          5 |         75 |        325 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\BasicTexturing.shader                                       | UnityShader |        127 |          0 |         35 |        162 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\Dissolve.shader                                             | UnityShader |        512 |          7 |        125 |        644 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\HelloShader.shader                                          | UnityShader |        111 |          0 |         31 |        142 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\PBR.shader                                                  | UnityShader |        382 |          6 |        101 |        489 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\ScrollingTextures.shader                                    | UnityShader |         57 |          0 |         11 |         68 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\Silhouette.shader                                           | UnityShader |         53 |          0 |         12 |         65 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Tut\Waves.shader                                                | UnityShader |        127 |          0 |         36 |        163 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Twist\Twist.shader                                              | UnityShader |        272 |          2 |         70 |        344 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Wireframe.cginc                                                 | UnityShader |         91 |          9 |         23 |        123 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\Wireframe.shader                                                | UnityShader |         27 |          2 |          4 |         33 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Art\Material\Shaders\clipAll.shader                                                  | UnityShader |         46 |          0 |          9 |         55 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\CHANGELOG.md                                                          | Markdown    |         40 |          0 |         15 |         55 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Documentation\MANUAL.html                                             | HTML        |        493 |          0 |         74 |        567 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Editor\CastVisualizerEditorWindow.cs                                  | C#          |        184 |          1 |         32 |        217 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Editor\HarmonyLib\Unity.CastVisualizer.Editor.HarmonyLib.asmdef       | JSON        |         14 |          0 |          0 |         14 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Editor\Unity.CastVisualizer.Editor.asmdef                             | JSON        |         19 |          0 |          0 |         19 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\BaseVisulizer.cs                                              | C#          |        155 |         15 |         30 |        200 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\CastVisualizerManager.cs                                      | C#          |        166 |         12 |         27 |        205 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\Physics2DPatches.cs                                           | C#          |      1,405 |         50 |        165 |      1,620 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\PhysicsPatches.cs                                             | C#          |        733 |         40 |        100 |        873 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\RenderUtil.cs                                                 | C#          |        330 |         10 |         73 |        413 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Runtime\Unity.CastVisualizer.Runtime.asmdef                           | JSON        |         20 |          0 |          0 |         20 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Samples\SampleScenes\Caster.cs                                        | C#          |        587 |         18 |         69 |        674 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\CastVisualizer\Samples\SampleScenes\Unity.CastVisualizer.Samples.SampleScenes.asmdef | JSON        |         19 |          0 |          0 |         19 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Actions\GameplayActions.cs                                                   | C#          |        344 |        247 |         27 |        618 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Afterimage.cs                                                                | C#          |         84 |          0 |         19 |        103 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\Collidable\Hitbox.cs                                              | C#          |         13 |          0 |          2 |         15 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\FirstSection.cs                                                   | C#          |         37 |          0 |         10 |         47 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerAnimator.cs                                                 | C#          |         68 |          0 |         14 |         82 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerCollisionHandler.cs                                         | C#          |         45 |          0 |         11 |         56 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerLocomotion.cs                                               | C#          |        490 |         21 |        135 |        646 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerManager.cs                                                  | C#          |         71 |          0 |         14 |         85 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\PlayerVFX.cs                                                      | C#          |        196 |          2 |         44 |        242 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\Section.cs                                                        | C#          |         54 |          0 |         14 |         68 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Components\Surrounding.cs                                                    | C#          |         54 |          0 |         14 |         68 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Composition\GameLifetimeScope.cs                                             | C#          |         61 |          0 |          7 |         68 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Composition\Installers\CoreInstaller.cs                                      | C#          |         29 |          3 |          3 |         35 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Composition\Installers\DesktopInstaller.cs                                   | C#          |         14 |          1 |          1 |         16 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Composition\Installers\MobileInstaller.cs                                    | C#          |         14 |          1 |          1 |         16 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\CameraConfig.cs                                                      | C#          |         18 |          0 |          3 |         21 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\Editor\EditorConfig.cs                                               | C#          |         14 |          0 |          2 |         16 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\InputConfig.cs                                                       | C#          |         14 |          1 |          2 |         17 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\PlayerConfig.cs                                                      | C#          |         10 |          0 |          2 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\SectionConfig.cs                                                     | C#          |         19 |          0 |          4 |         23 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\SurroundingConfig.cs                                                 | C#          |         19 |          0 |          4 |         23 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Configs\VFXConfig.cs                                                         | C#          |         13 |          0 |          2 |         15 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Editor\Game.Editor.asmdef                                                    | JSON        |         22 |          0 |          0 |         22 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Editor\PlayerVFXEditor.cs                                                    | C#          |         39 |          0 |          9 |         48 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Enums\CameraType.cs                                                          | C#          |         14 |          0 |          2 |         16 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Enums\CollisionResponse.cs                                                   | C#          |          9 |          0 |          0 |          9 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Enums\CollisionType.cs                                                       | C#          |          9 |          0 |          0 |          9 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Enums\GameState.cs                                                           | C#          |         10 |          0 |          0 |         10 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Game.asmdef                                                                  | JSON        |         21 |          0 |          0 |         21 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\ICollidable.cs                                         | C#          |          9 |          0 |          1 |         10 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\ICollisionNotification.cs                              | C#          |         10 |          0 |          1 |         11 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\IPlayerFlags.cs                                        | C#          |          8 |          0 |          1 |          9 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\IPlayerLocomotion.cs                                   | C#          |         17 |          0 |          3 |         20 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\IPlayerNotification.cs                                 | C#          |         12 |          0 |          1 |         13 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\ISection.cs                                            | C#          |         14 |          0 |          4 |         18 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Components\ISurrounding.cs                                        | C#          |         14 |          0 |          4 |         18 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\ISectionFactory.cs                                                | C#          |          8 |          0 |          1 |          9 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\ISurroundingFactory.cs                                            | C#          |          8 |          0 |          1 |          9 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\ICameraManager.cs                                         | C#          |          9 |          0 |          2 |         11 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\IGameManager.cs                                           | C#          |         15 |          0 |          3 |         18 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\IInputHandler.cs                                          | C#          |         12 |          0 |          1 |         13 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\IScoreManager.cs                                          | C#          |          9 |          0 |          2 |         11 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\ISectionManager.cs                                        | C#          |          7 |          0 |          0 |          7 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Interfaces\Systems\IVFXManager.cs                                            | C#          |          9 |          0 |          1 |         10 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\SectionFactory.cs                                                            | C#          |         23 |          0 |          5 |         28 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\SurroundingFactory.cs                                                        | C#          |         23 |          0 |          5 |         28 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\CameraManager.cs                                                     | C#          |         54 |          0 |         14 |         68 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\GameManager.cs                                                       | C#          |         37 |          0 |          6 |         43 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\KeyboardInputHandler.cs                                              | C#          |         48 |          0 |         10 |         58 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\ScoreManager.cs                                                      | C#          |         44 |          0 |         14 |         58 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\SectionManager.cs                                                    | C#          |         60 |          0 |         14 |         74 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\SurroundingManager.cs                                                | C#          |         60 |          0 |         14 |         74 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\TouchInputHandler.cs                                                 | C#          |         69 |          0 |         13 |         82 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\Systems\VFXManager.cs                                                        | C#          |         64 |          1 |         18 |         83 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\TriggerRelay.cs                                                              | C#          |         14 |          0 |          3 |         17 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\UI\GameUI_DEPRECATED.cs                                                      | C#          |         47 |          2 |         11 |         60 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Scripts\UI\MainUIController.cs                                                       | C#          |         72 |          0 |         14 |         86 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl                                               | HLSL        |        130 |         18 |         31 |        179 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader                                  | UnityShader |        113 |          2 |         31 |        146 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader                                        | UnityShader |        123 |          3 |         30 |        156 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader                                               | UnityShader |        113 |          2 |         31 |        146 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader                                          | UnityShader |        253 |          4 |         70 |        327 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF SSD SpaceWarp.shader                                    | UnityShader |        392 |          0 |        100 |        492 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader                                              | UnityShader |        253 |          4 |         65 |        322 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF SpaceWarp.shader                                        | UnityShader |        406 |          4 |        114 |        524 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader                                   | UnityShader |        198 |         10 |         51 |        259 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader                                   | UnityShader |        193 |          8 |         52 |        253 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD SpaceWarp.shader                             | UnityShader |        383 |          5 |         98 |        486 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader                                       | UnityShader |         82 |          4 |         21 |        107 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SpaceWarp.shader                                 | UnityShader |        347 |         14 |         90 |        451 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader                                    | UnityShader |        290 |         15 |         84 |        389 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader                                           | UnityShader |        192 |          8 |         51 |        251 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader                                   | UnityShader |        104 |          8 |         28 |        140 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader                                          | UnityShader |        123 |          4 |         33 |        160 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_SDF.shader                                                  | UnityShader |        253 |          4 |         70 |        327 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMP_Sprite.shader                                               | UnityShader |        111 |          0 |         21 |        132 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMPro.cginc                                                     | UnityShader |         63 |          2 |         20 |         85 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc                                              | UnityShader |        129 |          2 |         35 |        166 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc                                          | UnityShader |         62 |          6 |         13 |         81 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc                                             | UnityShader |         75 |          7 |         18 |        100 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\DOTween.XML                                     | XML         |      3,107 |          0 |          1 |      3,108 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Editor\DOTweenEditor.XML                        | XML         |        189 |          0 |          1 |        190 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTween.Modules.asmdef                  | JSON        |          3 |          0 |          1 |          4 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleAudio.cs                   | C#          |         94 |         80 |         25 |        199 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleEPOOutline.cs              | C#          |        109 |         18 |         20 |        147 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModulePhysics.cs                 | C#          |        137 |         60 |         20 |        217 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModulePhysics2D.cs               | C#          |        125 |         51 |         18 |        194 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleSprite.cs                  | C#          |         63 |         17 |         14 |         94 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs                      | C#          |        390 |        203 |         70 |        663 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUIToolkit.cs               | C#          |         89 |         61 |         12 |        162 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUnityVersion.cs            | C#          |        254 |         99 |         37 |        390 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\Thirdparty\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUtils.cs                   | C#          |        130 |         27 |         18 |        175 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\UI Toolkit\Documents\GameUIDocument.uxml                                             | UnityUXML   |          8 |          0 |          1 |          9 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Assets\UI Toolkit\Stylesheets\GameStylesheet.uss                                            | UnityUSS    |         56 |          0 |          6 |         62 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Packages\manifest.json                                                                      | JSON        |         65 |          0 |          1 |         66 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\Packages\packages-lock.json                                                                 | JSON        |        546 |          0 |          1 |        547 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\README.md                                                                                   | Markdown    |          5 |          0 |          3 |          8 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UIElements.xsd                                                             | XML         |         37 |          0 |          0 |         37 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.GraphToolkit.Editor.xsd                                              | XML         |         12 |          0 |          0 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.GraphToolkit.ItemLibrary.Editor.xsd                                  | XML         |         12 |          0 |          0 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Multiplayer.PlayMode.Editor.xsd                                      | XML         |         20 |          0 |          0 |         20 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Profiling.Editor.UI.xsd                                              | XML         |         53 |          0 |          0 |         53 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Profiling.Editor.xsd                                                 | XML         |         38 |          0 |          0 |         38 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Timeline.Foundation.View.xsd                                         | XML         |         69 |          0 |          0 |         69 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.Timeline.Foundation.Widgets.xsd                                      | XML         |         83 |          0 |          0 |         83 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.UI.Builder.xsd                                                       | XML         |        439 |          0 |          0 |        439 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\Unity.UIToolkit.Editor.xsd                                                 | XML         |      1,119 |          0 |          0 |      1,119 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Accessibility.xsd                                              | XML         |         43 |          0 |          0 |         43 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Animations.AnimationWindow.Widgets.xsd                         | XML         |         70 |          0 |          0 |         70 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Audio.UIElements.xsd                                           | XML         |         37 |          0 |          0 |         37 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Connect.xsd                                                    | XML         |         12 |          0 |          0 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Experimental.GraphView.xsd                                     | XML         |         30 |          0 |          0 |         30 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Inspector.GraphicsSettingsInspectors.xsd                       | XML         |         12 |          0 |          0 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Inspector.xsd                                                  | XML         |         15 |          0 |          0 |         15 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Overlays.xsd                                                   | XML         |         47 |          0 |          0 |         47 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.PackageManager.UI.Internal.xsd                                 | XML         |        290 |          0 |          0 |        290 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Rendering.Converter.xsd                                        | XML         |         12 |          0 |          0 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Rendering.xsd                                                  | XML         |         33 |          0 |          0 |         33 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Search.xsd                                                     | XML         |         15 |          0 |          0 |         15 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.ShaderGraph.Drawing.xsd                                        | XML         |         41 |          0 |          0 |         41 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Shaders.xsd                                                    | XML         |         12 |          0 |          0 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.ShortcutManagement.xsd                                         | XML         |         21 |          0 |          0 |         21 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.Toolbars.xsd                                                   | XML         |         12 |          0 |          0 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.U2D.Graphics.Profiler.UI.xsd                                   | XML         |         20 |          0 |          0 |         20 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.U2D.Profiling.xsd                                              | XML         |         36 |          0 |          0 |         36 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.UIElements.Debugger.xsd                                        | XML         |         12 |          0 |          0 |         12 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.UIElements.ProjectSettings.xsd                                 | XML         |         52 |          0 |          0 |         52 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.UIElements.xsd                                                 | XML         |        328 |          0 |          0 |        328 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEditor.xsd                                                            | XML         |         14 |          0 |          0 |         14 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEngine.Accessibility.xsd                                              | XML         |         22 |          0 |          0 |         22 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEngine.UIElements.xsd                                                 | XML         |      1,260 |          0 |          0 |      1,260 |
+| c:\Users\j8a8m\Desktop\Project\Project Runner\UIElementsSchema\UnityEngine.xsd                                                            | XML         |         48 |          0 |          0 |         48 |
+| Total                                                                                                                                     |             |     24,279 |      1,266 |      3,307 |     28,852 |
++-------------------------------------------------------------------------------------------------------------------------------------------+-------------+------------+------------+------------+------------+

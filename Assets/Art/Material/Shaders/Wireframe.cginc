@@ -93,7 +93,7 @@ void geom(triangle v2g i[3], inout TriangleStream<g2f> triangleStream)
 
 float3 Rainbow(float t)
 {
-    float3 phase = float3(0.0, 0.666667, 0.333333);
+    float3 phase = float3(0.1, 0.15, 0.2);
 
     return saturate(
         abs(frac(t + phase) * 6.0 - 3.0) - 1.0
@@ -114,7 +114,9 @@ fixed4 frag(g2f i) : SV_Target
     float t = exp2(_WireSmoothness * -1.0 * minDistanceToEdge * minDistanceToEdge);
 
     float camDist = distance(i.worldSpacePosition, _WorldSpaceCameraPos);
-    float3 wireColor = camDist > 10 ? _WireColor : Rainbow(camDist * 0.3f) * 30;
+
+    float3 wireColor = camDist > 8 ? _WireColor : Rainbow(camDist * 0.3f) * 30;
+    //float3 wireColor = _WireColor;
     fixed4 finalColor = lerp(_BaseColor, float4(wireColor, 0), t);
 
     return finalColor;

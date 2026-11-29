@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Stylesheets/MainMenuUI.uss?fileID=7433441132597879392&amp;guid=534ad664f386c1a43a0f7d5744aa0375&amp;type=3#MainMenuUI"/>
+    <ui:VisualElement name="main" picking-mode="Ignore" style="flex-grow: 1;">
+        <ui:VisualElement name="title-card">
+            <ui:Label text="NEXO" name="title-top"/>
+            <ui:Label text="://RUN" name="title-down"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

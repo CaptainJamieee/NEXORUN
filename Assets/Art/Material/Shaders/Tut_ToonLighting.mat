@@ -11,7 +11,8 @@ Material:
   m_Shader: {fileID: 4800000, guid: 150f018ac3b6d5b42a5880291ae1bcd7, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
+  m_ValidKeywords:
+  - _HIDE_OUTLINE
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -19,7 +20,7 @@ Material:
   m_CustomRenderQueue: -1
   stringTagMap: {}
   disabledShaderPasses: []
-  m_LockedProperties: 
+  m_LockedProperties: _Speed
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
@@ -36,25 +37,25 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints:
-    - _Outline: 0
+    - _Outline: 1
     - _RainbowOutline: 0
     m_Floats:
     - _AlphaToMask: 0
     - _Cull: 2
     - _Cutoff: 0.5
-    - _CutoffHeight: 0.99
+    - _CutoffHeight: 1.83
     - _CycleSpeed: 1
-    - _EdgeThickness: 0.2
+    - _EdgeThickness: 0.195
     - _FresnelPower: 3.7
     - _FresnelStrength: 0.23
     - _Glossiness: 1
     - _NoiseScale: 219.8
-    - _NoiseStrength: 0.67
+    - _NoiseStrength: 0.606
     - _NormalStrength: 1.07
     - _OutlineThickness: 0.0219
     - _Scale: 1
     - _Speed: 0.5
-    - _Threshold: 0
+    - _Threshold: 0.48
     m_Colors:
     - _AmbientLighting: {r: 1, g: 1, b: 1, a: 1}
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}

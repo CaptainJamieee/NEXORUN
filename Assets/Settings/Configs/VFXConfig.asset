@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: VFXConfig
   m_EditorClassIdentifier: Game::Game.Configs.VFXConfig
   afterimagePrefab: {fileID: 4672539312422710676, guid: 6c798af5a9f3db344b361e56badfb3e4, type: 3}
+  floorCubePrefab: {fileID: 2105117994514297892, guid: ff7f83ce9e417a34a960d85dd6fa0300, type: 3}

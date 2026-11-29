@@ -1,0 +1,106 @@
+:root {
+}
+
+#button-box {
+    right: 0%;
+    height: 100%;
+    justify-content: center;
+    align-items: flex-end;
+    align-self: flex-end;
+    align-content: auto;
+    width: 100%;
+}
+
+.main-button {
+    right: 0;
+    height: 15%;
+    margin-bottom: 1%;
+    padding-left: 0%;
+    font-size: 0;
+    background-color: rgba(0, 0, 0, 0);
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-size: 1% 100%;
+    transition-duration: 0.1s;
+    width: 70%;
+    flex-direction: row;
+}
+
+.main-button:hover {
+    right: 0;
+    height: 20%;
+    margin-bottom: 3%;
+    padding-left: 0%;
+    font-size: 0;
+    background-color: rgba(0, 0, 0, 0.984);
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    background-size: 1% 100%;
+    transition-duration: 0.1s;
+    transition-timing-function: ease-in-out;
+    rotate: 0 -0.5 1 3deg;
+    translate: 0 0%;
+    padding-top: 0%;
+    margin-top: 0%;
+    align-items: flex-start;
+    align-content: auto;
+    width: 70%;
+}
+
+.text-container {
+    width: 50%;
+    height: 100%;
+    left: 0;
+    rotate: -8deg;
+    bottom: 0;
+    position: relative;
+}
+
+.button-text {
+    -unity-font-definition: url("project://database/Assets/Art/Fonts/Rajdhani-Medium%20SDF.asset?fileID=11400000&guid=619f635a908ba55408bbae9485d4917e&type=2#Rajdhani-Medium SDF");
+    width: 100%;
+    height: 100%;
+    -unity-text-auto-size: none;
+    color: rgb(149, 149, 149);
+    -unity-text-align: middle-center;
+    align-self: flex-start;
+    font-size: 30px;
+    text-overflow: clip;
+    white-space: pre;
+    scale: 1 1 0;
+    transform-origin: center;
+}
+
+.main-button:hover .button-text {
+    -unity-font-definition: url("project://database/Assets/Art/Fonts/Rajdhani-Medium%20SDF.asset?fileID=11400000&guid=619f635a908ba55408bbae9485d4917e&type=2#Rajdhani-Medium SDF");
+    font-size: 35px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+    white-space: pre;
+}
+
+#black-background {
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.984);
+}

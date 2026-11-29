@@ -1,40 +1,70 @@
 using System;
+using DG.Tweening;
 using Game.Core.Abstractions;
 using Game.Enums;
+using ImprovedTimers;
 using Unity.Cinemachine;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 using VContainer.Unity;
 
 namespace Game.Systems
 {
-    public class CameraManager : ICameraManager, IStartable
+    public class CameraManager : ICameraManager, IStartable, IDisposable
     {   
-        public CameraType CurrentType => _currentType;
+        public Enums.CameraType CurrentType => _currentType;
 
-        private CameraType _currentType = CameraType.Base;
+        private Enums.CameraType _currentType = Enums.CameraType.Menu;
 
         private CinemachineCamera _currentCamera;
         private CinemachineCamera _baseCamera;
-        private CinemachineCamera _testCamera;
+        private CinemachineCamera _menuCamera;
 
-        private readonly CinemachineBrain _brain;
+        private readonly CinemachineBasicMultiChannelPerlin _noise;
+        private readonly IGameManager _game;
 
-        public CameraManager(CinemachineBrain brain, CameraAggregate aggregate)
+        public CameraManager(CinemachineBasicMultiChannelPerlin noise, CameraAggregate aggregate, IGameManager game)
         {   
-            if (brain == null) throw new NullReferenceException("brain");
+            if (noise == null) throw new NullReferenceException("noise");
             if (aggregate.baseCamera == null) throw new NullReferenceException("baseCamera");
-            if (aggregate.testCamera == null) throw new NullReferenceException("testCamera");
+            if (aggregate.menuCamera == null) throw new NullReferenceException("testCamera");
 
-            _brain = brain;
+            _noise = noise;
             _baseCamera = aggregate.baseCamera;
-            _testCamera = aggregate.testCamera;
+            _menuCamera = aggregate.menuCamera;
+            _game = game ?? throw new NullReferenceException("game");
         }
 
         public void Start()
         {
-            _currentCamera = _baseCamera;
+            _currentCamera = _menuCamera;
+            _game.OnStateChanged += StateChanged;
+
+            var timer = new CountdownTimer(0.05f);
+            timer.OnTimerStop += () =>
+            {
+                SwitchCamera(Enums.CameraType.Base);
+                timer.Dispose();
+            };
+            timer.Start();
+            
+
+            var startTimer = new CountdownTimer(0.65f);
+            startTimer.OnTimerStop += () =>
+            {
+                _game.StartGame();
+                startTimer.Dispose();
+            };
+            startTimer.Start();
         }
 
-        public void SwitchCamera(CameraType cameraType)
+
+        public void Dispose()
+        {
+            
+        }
+
+        public void SwitchCamera(Enums.CameraType cameraType)
         {
             if (_currentType == cameraType) return;
 
@@ -48,21 +78,29 @@ namespace Game.Systems
             _currentType = cameraType;
         }
 
-        private bool GetCamera(CameraType cameraType, out CinemachineCamera camera)
+        private bool GetCamera(Enums.CameraType cameraType, out CinemachineCamera camera)
         {   
             camera = null;
 
             switch (cameraType)
             {
-                case CameraType.Base:
+                case Enums.CameraType.Base:
                     camera = _baseCamera;
                     return true;
-                case CameraType.Test:
-                    camera = _testCamera;
+                case Enums.CameraType.Menu:
+                    camera = _menuCamera;
                     return true;
             }
 
             return false;
+        }
+
+        private void StateChanged(GameState oldState, GameState newState)
+        {
+            if (oldState == GameState.Playing && newState == GameState.Stopped)
+            {
+                DOTween.To(() => _noise.AmplitudeGain, x => _noise.AmplitudeGain = x, 0, 1f);
+            }
         }
     }
 }

@@ -11,8 +11,7 @@ Material:
   m_Shader: {fileID: 4800000, guid: 150f018ac3b6d5b42a5880291ae1bcd7, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
-  m_ValidKeywords:
-  - _RAINBOW_OUTLINE
+  m_ValidKeywords: []
   m_InvalidKeywords:
   - _NOISE_TYPE_VORONOI
   m_LightmapFlags: 4
@@ -40,14 +39,14 @@ Material:
     m_Ints:
     - _Outline: 0
     - _RainbowEdge: 0
-    - _RainbowOutline: 1
+    - _RainbowOutline: 0
     m_Floats:
     - _AlphaClip: 1
     - _AlphaToMask: 1
     - _AnimationSpeed: 10
     - _Cull: 2
     - _Cutoff: 0.5
-    - _CutoffHeight: 1.0000001
+    - _CutoffHeight: -1.15
     - _CycleSpeed: 2
     - _EdgeThickness: 0.079
     - _Frequency: 10

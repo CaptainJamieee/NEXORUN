@@ -5,12 +5,12 @@ namespace Game.Enums
     public enum CameraType
     {
         Base,
-        Test
+        Menu
     }
 
     public struct CameraAggregate
     {
         public CinemachineCamera baseCamera;
-        public CinemachineCamera testCamera;
+        public CinemachineCamera menuCamera;
     }
 }

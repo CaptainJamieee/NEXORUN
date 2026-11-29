@@ -1,0 +1,38 @@
+:root {
+}
+
+#title-card {
+    left: 0;
+    width: 45%;
+    top: 0;
+    height: 60%;
+    justify-content: center;
+    align-self: flex-start;
+}
+
+#title-top {
+    background-color: rgba(0, 0, 0, 0.788);
+    -unity-font-definition: url("project://database/Assets/Art/Fonts/Rajdhani-Medium%20SDF.asset?fileID=11400000&guid=619f635a908ba55408bbae9485d4917e&type=2#Rajdhani-Medium SDF");
+    color: rgb(255, 255, 255);
+    font-size: 200px;
+    -unity-text-align: middle-center;
+    margin-right: 47%;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    margin-bottom: 0;
+    height: 28%;
+    left: 5%;
+}
+
+#title-down {
+    background-color: rgba(0, 0, 0, 0.788);
+    -unity-font-definition: url("project://database/Assets/Art/Fonts/Rajdhani-Medium%20SDF.asset?fileID=11400000&guid=619f635a908ba55408bbae9485d4917e&type=2#Rajdhani-Medium SDF");
+    color: rgb(255, 255, 255);
+    font-size: 200px;
+    -unity-text-align: middle-center;
+    margin-right: 35%;
+    height: 28%;
+    left: 8%;
+}

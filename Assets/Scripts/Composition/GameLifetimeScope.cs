@@ -1,12 +1,8 @@
-using Game.Core.Abstractions;
-using Game.Systems;
 using VContainer;
 using VContainer.Unity;
 using UnityEngine;
 using Game.Components;
 using Game.Configs;
-using Game.Factories;
-using Game;
 using Game.Editor;
 using Unity.Cinemachine;
 using Game.Enums;
@@ -17,28 +13,30 @@ namespace Game.Composition
     {   
         [Header("Components")]
         [SerializeField] private Section _firstSection;
+        [SerializeField] private Surrounding _firstSurrounding;
         [SerializeField] private PlayerLocomotion _playerLoco;
         [SerializeField] private PlayerManager _playerManager;
         [SerializeField] private PlayerCollisionHandler _colHandler;
 
         [Header("Cameras")]
         [SerializeField] private CinemachineCamera _baseCamera;
-        [SerializeField] private CinemachineCamera _testCamera;
-        [SerializeField] private CinemachineBrain _cinBrain;
+        [SerializeField] private CinemachineCamera _menuCamera;
+        [SerializeField] private CinemachineBasicMultiChannelPerlin _cinNoise;
 
         [Header("Configs")]
         [SerializeField] private SectionConfig _sectionConfig;
         [SerializeField] private PlayerConfig _playerConfig;
         [SerializeField] private VFXConfig _VFXConfig;
         [SerializeField] private InputConfig _inputConfig;
+        [SerializeField] private SurroundingConfig _surroundingConfig;
 #if UNITY_EDITOR
         [SerializeField] private EditorConfig _editorConfig;
 #endif
 
         protected override void Configure(IContainerBuilder builder)
         {   
-            CoreInstaller.Install(builder, _playerLoco, _playerManager, _colHandler, _sectionConfig, _playerConfig, _VFXConfig, _inputConfig, _firstSection, 
-                _cinBrain, new CameraAggregate{baseCamera = _baseCamera, testCamera = _testCamera});
+            CoreInstaller.Install(builder, _playerLoco, _playerManager, _colHandler, _sectionConfig, _playerConfig, _VFXConfig, _inputConfig, _surroundingConfig,
+                _firstSection, _firstSurrounding, _cinNoise, new CameraAggregate{baseCamera = _baseCamera, menuCamera = _menuCamera});
 
 #if UNITY_EDITOR
             switch (_editorConfig.platform)
@@ -50,7 +48,7 @@ namespace Game.Composition
                     break;
                 case GamePlatform.Desktop:
                     Application.targetFrameRate = 120;
-                    _baseCamera.Lens.FieldOfView = 80;
+                    _baseCamera.Lens.FieldOfView = 90;
                     DesktopInstaller.Install(builder);
                     break;
             }
@@ -64,7 +62,6 @@ namespace Game.Composition
             _baseCamera.Lens.FieldOfView = 80;
             DesktopInstaller.Install(builder);
 #endif
-
         }
     }
 }

@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e738d1aa3280e54f93fe37abff8865b, type: 3}
   m_Name: PlayerConfig
   m_EditorClassIdentifier: Game::Game.Configs.PlayerConfig
-  BaseMoveSpeed: 10
-  BaseJumpHeight: 2
+  baseMoveSpeed: 10
+  baseJumpHeight: 2

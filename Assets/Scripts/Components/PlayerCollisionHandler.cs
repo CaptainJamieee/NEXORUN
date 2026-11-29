@@ -1,4 +1,5 @@
 using System;
+using Game.Abstractions;
 using Game.Core.Abstractions;
 using Game.Enums;
 using ImprovedTimers;
@@ -31,7 +32,21 @@ namespace Game.Components
 
         private void OnTriggerEnter(Collider other)
         {
-            if (!other.TryGetComponent(out ICollidable collidable)) return;
+            if (other.TryGetComponent(out ICollidable collidable))
+                HandleCollidable(collidable);
+
+            if (other.TryGetComponent(out IPickupable pickupable))
+                HandlePickupables(pickupable);
+
+        }
+
+        private void HandlePickupables(IPickupable pickupable)
+        {
+            Debug.Log("PICKUPABLE!");
+        }
+
+        private void HandleCollidable(ICollidable collidable)
+        {
             if (HasGrace) return;
         
             var type = collidable.GetCollisionType();

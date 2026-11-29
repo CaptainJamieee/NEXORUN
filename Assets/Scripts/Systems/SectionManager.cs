@@ -24,7 +24,7 @@ namespace Game.Systems
             _currentSection = firstSection ?? throw new NullReferenceException("firstSection");
         }
 
-         public void Start()
+        public void Start()
         {
             _currentSection.OnLoadNewTriggered += LoadNewSection;
         }
@@ -60,7 +60,8 @@ namespace Game.Systems
             _currentSection.OnLoadNewTriggered -= LoadNewSection;
             _previousSection = _currentSection;
             
-            var section = _factory.SpawnSection("movtest", new(-20, -20, -20));
+            int random = UnityEngine.Random.Range(1,4);
+            var section = _factory.SpawnSection($"01", new(-20, -20, -20));
             Vector3 targetEntryWorldPos = _currentSection.ExitWorldPosition;
             Vector3 entryOffsetWorld = section.EntryLocalOffset;
             section.Position = targetEntryWorldPos - entryOffsetWorld;

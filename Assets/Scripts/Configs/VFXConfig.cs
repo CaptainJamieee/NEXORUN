@@ -6,9 +6,9 @@ using System;
 
 namespace Game.Configs
 {
-    [CreateAssetMenu(fileName = "VFXConfig", menuName = "Configs/VFXConfig")]
     public class VFXConfig : ScriptableObject
     {
         public Afterimage afterimagePrefab;
+        public GameObject floorCubePrefab;
     }
 }

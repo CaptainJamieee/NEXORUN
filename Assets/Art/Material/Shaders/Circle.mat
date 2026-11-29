@@ -28,7 +28,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BaseTexture:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 50c3eebad9e0ded41b8d11d4e92521e7, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _NormalTexture:
@@ -45,7 +45,7 @@ Material:
     - _Cull: 2
     - _CutoffHeight: 0
     - _CycleSpeed: 1
-    - _Displacement: 0.3915658
+    - _Displacement: 0.11
     - _EdgeThickness: 0.02
     - _Frequency: 10
     - _FresnelPower: 3.7
@@ -57,7 +57,7 @@ Material:
     - _OutlineThickness: 0.05
     - _Scale: 1
     - _Speed: 0.5
-    - _TessellationAmount: 1
+    - _TessellationAmount: 36.2
     - _TessellationFadeEnd: 50
     - _TessellationFadeStart: 25
     - _Threshold: 0.206

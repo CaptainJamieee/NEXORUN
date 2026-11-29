@@ -1,0 +1,22 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/Stylesheets/MainButtons.uss?fileID=7433441132597879392&amp;guid=4f05351148f47c2439e24bda52a56805&amp;type=3#MainButtons"/>
+    <ui:VisualElement picking-mode="Ignore" style="flex-grow: 1;">
+        <ui:GroupBox name="button-box" picking-mode="Ignore">
+            <ui:Button text="" name="play-button" class="main-button">
+                <ui:VisualElement name="text-container" picking-mode="Ignore" tabindex="-1" class="text-container">
+                    <ui:Label text="play" name="play-text" picking-mode="Ignore" triple-click-selects-line="false" double-click-selects-word="false" display-tooltip-when-elided="false" class="button-text"/>
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button text="" name="settings-button" class="main-button">
+                <ui:VisualElement name="text-container" picking-mode="Ignore" tabindex="-1" class="text-container" style="flex-grow: 1;">
+                    <ui:Label text="settings" name="settings-text" picking-mode="Ignore" triple-click-selects-line="false" double-click-selects-word="false" display-tooltip-when-elided="false" enable-rich-text="false" class="button-text"/>
+                </ui:VisualElement>
+            </ui:Button>
+            <ui:Button text="" name="quit-button" class="main-button">
+                <ui:VisualElement name="text-container" picking-mode="Ignore" tabindex="-1" class="text-container" style="flex-grow: 1;">
+                    <ui:Label text="quit" name="play-text" picking-mode="Ignore" triple-click-selects-line="false" double-click-selects-word="false" display-tooltip-when-elided="false" class="button-text"/>
+                </ui:VisualElement>
+            </ui:Button>
+        </ui:GroupBox>
+    </ui:VisualElement>
+</ui:UXML>

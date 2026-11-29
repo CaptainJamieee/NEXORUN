@@ -36,13 +36,13 @@ namespace Game.Components
             _targetPos = _transform.position;
         }
 
-        private void OnEnable()
+        public virtual void OnEnable()
         {
             _loadNewRelay.OnRelayTriggerEnter += RequestLoadNew;
             _unloadPrevRelay.OnRelayTriggerEnter += RequestUnloadPrevious;
         }
 
-        private void OnDisable()
+        public virtual void OnDisable()
         {
             _loadNewRelay.OnRelayTriggerEnter -= RequestLoadNew;
             _unloadPrevRelay.OnRelayTriggerEnter -= RequestUnloadPrevious;

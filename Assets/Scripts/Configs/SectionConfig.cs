@@ -8,7 +8,7 @@ namespace Game.Configs
 {
     [CreateAssetMenu(fileName = "SectionConfig", menuName = "Configs/SectionConfig")]
     public class SectionConfig : ScriptableObject
-    {
+    {   
         [SerializeField] private Dictionary<string, Section> _sections;
 
         public Section GetSectionByName(string name)
