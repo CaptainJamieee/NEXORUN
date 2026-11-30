@@ -2028,6 +2028,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ground
       objectReference: {fileID: 0}
+    - target: {fileID: 1322062545400549890, guid: b097edcc848552b4193c21b513acd1bb, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 5906670320557079662, guid: b097edcc848552b4193c21b513acd1bb, type: 3}
       propertyPath: m_Convex
       value: 0

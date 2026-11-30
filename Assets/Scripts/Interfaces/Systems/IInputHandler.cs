@@ -9,5 +9,7 @@ namespace Game.Core.Abstractions
         event Action OnLeft;
         event Action OnDown;
         event Action OnRight;
+        
+        event Action<bool> OnPause;
     }
 }

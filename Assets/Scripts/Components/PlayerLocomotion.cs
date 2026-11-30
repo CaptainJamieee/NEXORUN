@@ -45,7 +45,6 @@ namespace Game.Components
         [SerializeField, Min(0f)] private float _groundStickVelocity = 2f;
 
         [Header("Grounding")]
-        [Tooltip("Assign the layer used by your track / ground colliders. If left empty, the script looks for a layer named Walkable.")]
         [SerializeField] private LayerMask _walkableMask;
         [SerializeField, Min(0.01f)] private float _groundProbeStart = 0.35f;
         [SerializeField, Min(0.01f)] private float _groundSnapDistance = 0.45f;
@@ -63,7 +62,6 @@ namespace Game.Components
         [SerializeField, Min(0.1f)] private float _crouchDuration = 1f;
         [SerializeField, Min(0.1f)] private float _crouchHeight = 1f;
         [SerializeField, Min(0f)] private float _airCrouchImpulse = 10f;
-        [Tooltip("Layers which can prevent the player from standing up. Include obstacle trigger layers if those triggers should block standing.")]
         [SerializeField] private LayerMask _standClearanceMask = ~0;
 
         [Header("Moving Ground")]
@@ -144,7 +142,7 @@ namespace Game.Components
                 _walkableMask = LayerMask.GetMask("Walkable");
 
             if (_walkableMask.value == 0)
-                Debug.LogError("PlayerLocomotion: No Walkable layer is assigned or defined.", this);
+                Debug.LogError("No Walkable layer is assigned or defined.", this);
 
             TrySubscribe();
         }
@@ -152,7 +150,7 @@ namespace Game.Components
         private void Start()
         {
             if (_config == null)
-                throw new NullReferenceException("PlayerLocomotion has not been constructed with PlayerConfig.");
+                throw new NullReferenceException("config");
 
             MoveSpeed = _config.baseMoveSpeed;
             JumpHeight = _config.baseJumpHeight;
@@ -183,7 +181,7 @@ namespace Game.Components
 
         private void Update()
         {
-            if (_char == null || !_char.enabled)
+            if (_char == null || !_char.enabled || !_game.IsPlaying())
                 return;
 
             float delta = Time.deltaTime;
@@ -433,18 +431,30 @@ namespace Game.Components
                 return;
             }
 
-            Vector3 origin = _transform.position +
-                            Vector3.up * _groundMotionProbeHeight;
+            Vector3 center = _transform.position + _char.center;
 
-            float distance = _groundMotionProbeHeight +
-                            _groundMotionProbeDepth;
+            float radius = _char.radius * 0.95f;
+            float halfHeight = Mathf.Max(_char.height * 0.5f, radius);
 
-            if (!Physics.Raycast(
-                    origin,
+            Vector3 point1 = center + Vector3.up * (halfHeight - radius);
+            Vector3 point2 = center - Vector3.up * (halfHeight - radius);
+
+            Vector3 offset = Vector3.up * _groundMotionProbeHeight;
+
+            point1 += offset;
+            point2 += offset;
+
+            float distance = _groundMotionProbeHeight + _groundMotionProbeDepth;
+
+            if (!Physics.CapsuleCast(
+                    point1,
+                    point2,
+                    radius,
                     Vector3.down,
                     out RaycastHit hit,
                     distance,
-                    _walkableMask))
+                    _walkableMask,
+                    QueryTriggerInteraction.Ignore))
             {
                 _hasGroundSurfaceSample = false;
                 return;
@@ -621,6 +631,7 @@ namespace Game.Components
             _input.OnUp += Jump;
             _input.OnDown += Crouch;
             _colNotification.OnHitStumble += HandleStumbleHit;
+            _game.OnRestartRequested += Restart;
             _isSubscribed = true;
         }
 
@@ -633,6 +644,8 @@ namespace Game.Components
             _input.OnRight -= MoveRight;
             _input.OnUp -= Jump;
             _input.OnDown -= Crouch;
+            _game.OnRestartRequested -= Restart;
+
 
             if (_colNotification != null)
                 _colNotification.OnHitStumble -= HandleStumbleHit;
@@ -641,5 +654,19 @@ namespace Game.Components
         }
 
         #endregion
+
+        private void Restart()
+        {
+            MoveSpeed = _config.baseMoveSpeed;
+            JumpHeight = _config.baseJumpHeight;
+
+            PreviousLane = 0;
+            _laneX = 0;
+            CurrentLane = 0;
+
+            _char.enabled = false;
+            _transform.position = Vector3.zero;
+            _char.enabled = true;
+        }
     }
 }

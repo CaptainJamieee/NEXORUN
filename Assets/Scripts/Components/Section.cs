@@ -12,7 +12,7 @@ namespace Game.Components
 
         public Vector3 Position { get => _targetPos; set {
                 _targetPos = value;
-                _transform.position = _targetPos;
+                if (_transform != null) transform.position = _targetPos;
             }
         }
 
@@ -60,7 +60,10 @@ namespace Game.Components
         }
 
         public void Dispose()
-        {
+        {   
+            if (this == null || gameObject.IsDestroying()) return;
+
+            _transform = null;
             Destroy(gameObject);
         }
     }

@@ -217,7 +217,8 @@ namespace Game.Components
 
         private void OnStateChanged(GameState oldState, GameState newState)
         {
-            if (oldState == GameState.Inactive && newState == GameState.Playing)
+            if ((oldState == GameState.Inactive && newState == GameState.Playing) ||
+                (oldState == GameState.Stopped && newState == GameState.Playing))
             {
                 Assimilate(1f, 0.5f);
             }

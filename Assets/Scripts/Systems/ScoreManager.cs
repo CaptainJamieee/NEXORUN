@@ -25,23 +25,23 @@ namespace Game.Systems
         #region Lifecycle
         public void Start()
         {
-        
+            _game.OnRestartRequested += Restart;
         }
 
         public void Tick()
         {   
+            if (!_game.IsPlaying()) return;
+
             float delta = Time.deltaTime;
 
-            if (_game.IsPlaying())
-            {
-                UpdateScore(delta);
-            }
+            UpdateScore(delta);
         }
 
         public void Dispose()
         {
-            
+            _game.OnRestartRequested -= Restart;
         }
+
         #endregion
 
         private void UpdateScore(float delta)
@@ -53,6 +53,13 @@ namespace Game.Systems
 
             if (_score != lastScore)
                 OnScoreChanged?.Invoke(_score);
+        }
+
+        private void Restart()
+        {
+            _score = 0;
+            _trueScore = 0;
+            OnScoreChanged?.Invoke(0);
         }
     }
 }

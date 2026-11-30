@@ -5,6 +5,7 @@ using Game.Core.Abstractions;
 using Game.Enums;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 using VContainer;
 
 namespace Game.UI
@@ -17,6 +18,9 @@ namespace Game.UI
         
         [Header("Score")]
         [SerializeField] private TextMeshProUGUI _scoreTMP;
+
+        [Header("Settings")]
+        [SerializeField] private Button _settingsBtn;
         
         private IScoreManager _score;
         private IGameManager _game;
@@ -36,12 +40,17 @@ namespace Game.UI
         {
             _score.OnScoreChanged += ScoreChanged;
             _game.OnStateChanged += StateChanged;
+
+            _settingsBtn.onClick.AddListener(SettingsClicked);
         }
+
 
         private void OnDisable()
         {   
             _score.OnScoreChanged -= ScoreChanged;
             _game.OnStateChanged -= StateChanged;
+
+            _settingsBtn.onClick.RemoveAllListeners();
         }
 
         private void OpenUI(float duration = 0.3f, float delay = 0f)
@@ -61,10 +70,17 @@ namespace Game.UI
             _scoreTMP.text = score.ToString();
         }
 
+        private void SettingsClicked()
+        {
+            _game.PauseGame();
+        }
+
         private void StateChanged(GameState oldState, GameState newState)
         {
             if (oldState == GameState.Playing)
                 CloseUI(0.1f);
+            else if (oldState == GameState.Paused && newState == GameState.Playing)
+                OpenUI(0.1f);
         }
     }
 }

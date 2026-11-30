@@ -54,7 +54,7 @@ namespace Game.Components
         private void OnStateChanged(GameState oldState, GameState newState)
         {
             if (newState == GameState.Playing) _animator.SetFloat(SprintMulti, _currSprintMulti);
-            else _animator.SetFloat(SprintMulti, _currSprintMulti = 0);
+            else _animator.SetFloat(SprintMulti, 0);
         }
 
         private void OnGroundedChanged(bool value)

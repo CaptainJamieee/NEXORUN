@@ -14,6 +14,8 @@ namespace Game.Systems
         public event Action OnDown;
         public event Action OnRight;
 
+        public event Action<bool> OnPause;
+
         private Vector2 _startPosition = Vector2.zero;
         private Vector2 _endPosition = Vector2.zero;
         private double _startTime = 0d;
@@ -35,8 +37,11 @@ namespace Game.Systems
             _actions.Touch.PrimaryContact.started += OnStartTouchPrimary;
             _actions.Touch.PrimaryContact.canceled += OnEndTouchPrimary;
             
+            Application.focusChanged += OnFocusChanged;
+            
             _actions.Enable();
         }
+
 
         public void Dispose()
         {
@@ -54,6 +59,11 @@ namespace Game.Systems
             _endPosition = _actions.Touch.PrimaryPosition.ReadValue<Vector2>();
             _endTime = context.time;
             DetectSwipe();
+        }
+
+        private void OnFocusChanged(bool hasFocus)
+        {
+            if (!hasFocus) OnPause?.Invoke(true);
         }
 
         private void DetectSwipe()

@@ -5,7 +5,7 @@ using VContainer.Unity;
 
 namespace Game.Systems
 {
-    public class SurroundingManager : IStartable, ITickable
+    public class SurroundingManager : IStartable, IDisposable, ITickable
     {   
         public float Speed {get => _speed; set => _speed = value;}
 
@@ -27,6 +27,13 @@ namespace Game.Systems
         public void Start()
         {
             _currentSurrounding.OnLoadNewTriggered += LoadNewSurrounding;
+
+            _game.OnRestartRequested += Restart;
+        }
+
+        public void Dispose()
+        {
+            _game.OnRestartRequested -= Restart;
         }
 
         public void Tick()
@@ -67,6 +74,20 @@ namespace Game.Systems
             surrounding.Position = targetEntryWorldPos - entryOffsetWorld;
 
             _currentSurrounding = surrounding; 
+            _currentSurrounding.OnLoadNewTriggered += LoadNewSurrounding;
+            _currentSurrounding.OnUnloadPrevTriggered += UnloadPreviousSurrounding;
+        }
+
+        private void Restart()
+        {
+            // Reset speed
+
+            _currentSurrounding.OnUnloadPrevTriggered -= UnloadPreviousSurrounding;
+            _currentSurrounding.OnLoadNewTriggered -= LoadNewSurrounding;
+            _currentSurrounding.Dispose();
+            _previousSection?.Dispose();
+
+            _currentSurrounding = _factory.SpawnSurrounding("base", new(0,6.8f,203));
             _currentSurrounding.OnLoadNewTriggered += LoadNewSurrounding;
             _currentSurrounding.OnUnloadPrevTriggered += UnloadPreviousSurrounding;
         }

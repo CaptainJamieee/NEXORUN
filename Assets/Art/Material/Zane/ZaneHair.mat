@@ -45,7 +45,7 @@ Material:
     - _AnimationSpeed: 1
     - _Cull: 2
     - _Cutoff: 0.5
-    - _CutoffHeight: -1.15
+    - _CutoffHeight: 1.0000001
     - _CycleSpeed: 1
     - _EdgeThickness: 0.02
     - _Frequency: 1

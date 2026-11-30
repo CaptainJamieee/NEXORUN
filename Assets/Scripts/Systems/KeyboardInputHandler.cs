@@ -13,6 +13,8 @@ namespace Game.Systems
         public event Action OnDown;
         public event Action OnRight;
 
+        public event Action<bool> OnPause;
+
         private readonly GameplayActions _actions;
 
         public KeyboardInputHandler(GameplayActions actions)
@@ -26,6 +28,9 @@ namespace Game.Systems
             _actions.Keyboard.Left.performed += MoveLeft;
             _actions.Keyboard.Down.performed += MoveDown;
             _actions.Keyboard.Right.performed += MoveRight;
+
+            _actions.Keyboard.Pause.performed += Pause;
+            Application.focusChanged += OnFocusChanged;
             
             _actions.Enable();
         }
@@ -48,6 +53,16 @@ namespace Game.Systems
         private void MoveUp(InputAction.CallbackContext context)
         {
             OnUp?.Invoke();
+        }
+
+        private void Pause(InputAction.CallbackContext context)
+        {
+            OnPause?.Invoke(false);
+        }
+
+        private void OnFocusChanged(bool hasFocus)
+        {
+            if (!hasFocus) OnPause?.Invoke(true);
         }
 
         public void Dispose()

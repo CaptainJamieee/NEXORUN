@@ -78,7 +78,7 @@ namespace Game
 
         private void QuitTriggered()
         {
-            Debug.Log("Quit");
+            Application.Quit();
         }
 
         private void HideAllButtons(float pSpeed = 0.1f, float sSpeed = 0.1f, float qSpeed = 0.1f)
