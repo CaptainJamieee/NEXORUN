@@ -6,6 +6,7 @@ using Game.Configs;
 using Game.Editor;
 using Unity.Cinemachine;
 using Game.Enums;
+using Game.Settings;
 
 namespace Game.Composition
 {
@@ -31,12 +32,13 @@ namespace Game.Composition
         [SerializeField] private SurroundingConfig _surroundingConfig;
 #if UNITY_EDITOR
         [SerializeField] private EditorConfig _editorConfig;
-#endif
+#endif  
+        [SerializeField] private GameSettings _settings;
 
         protected override void Configure(IContainerBuilder builder)
         {   
             CoreInstaller.Install(builder, _playerLoco, _playerManager, _colHandler, _sectionConfig, _playerConfig, _VFXConfig, _inputConfig, _surroundingConfig,
-                _firstSection, _firstSurrounding, _cinNoise, new CameraAggregate{baseCamera = _baseCamera, menuCamera = _menuCamera});
+                _firstSection, _settings, _firstSurrounding, _cinNoise, new CameraAggregate{baseCamera = _baseCamera, menuCamera = _menuCamera});
 
 #if UNITY_EDITOR
             switch (_editorConfig.platform)

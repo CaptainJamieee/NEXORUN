@@ -79,7 +79,7 @@ namespace Game.UI
         {
             if (oldState == GameState.Playing)
                 CloseUI(0.1f);
-            else if (oldState == GameState.Paused && newState == GameState.Playing)
+            else if ((oldState == GameState.Paused || oldState == GameState.Stopped) && newState == GameState.Playing)
                 OpenUI(0.1f);
         }
     }

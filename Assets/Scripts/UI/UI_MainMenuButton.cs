@@ -55,5 +55,14 @@ namespace Game
             _rect.DOSizeDelta(new(0,0.4f), speed, false);
             _tmp.enabled = false;
         }
+
+        public void Show(float speed = 0.1f)
+        {
+            _rect.DOSizeDelta(new(2.8f, 0.4f), speed, false).OnComplete(() =>
+            {
+                _tmp.enabled = true;
+                _button.enabled = true; 
+            });
+        }
     }
 }

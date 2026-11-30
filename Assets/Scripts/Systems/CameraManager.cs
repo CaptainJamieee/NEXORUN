@@ -2,6 +2,7 @@ using System;
 using DG.Tweening;
 using Game.Core.Abstractions;
 using Game.Enums;
+using Game.Settings;
 using ImprovedTimers;
 using Unity.Cinemachine;
 using UnityEngine;
@@ -22,22 +23,26 @@ namespace Game.Systems
 
         private readonly CinemachineBasicMultiChannelPerlin _noise;
         private readonly IGameManager _game;
+        private readonly GameSettings _settings;
 
-        public CameraManager(CinemachineBasicMultiChannelPerlin noise, CameraAggregate aggregate, IGameManager game)
+        public CameraManager(CinemachineBasicMultiChannelPerlin noise, CameraAggregate aggregate, IGameManager game, GameSettings settings)
         {   
             if (noise == null) throw new NullReferenceException("noise");
             if (aggregate.baseCamera == null) throw new NullReferenceException("baseCamera");
             if (aggregate.menuCamera == null) throw new NullReferenceException("testCamera");
+            if (settings == null) throw new NullReferenceException("settings");
 
             _noise = noise;
             _baseCamera = aggregate.baseCamera;
             _menuCamera = aggregate.menuCamera;
             _game = game ?? throw new NullReferenceException("game");
+            _settings = settings;
         }
 
         public void Start()
         {
             _currentCamera = _menuCamera;
+            _noise.enabled =!_settings.ReduceMotionSickness;
             _game.OnStateChanged += StateChanged;
 
             var timer = new CountdownTimer(0.05f);

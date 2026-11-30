@@ -519,6 +519,7 @@ MonoBehaviour:
   _inputConfig: {fileID: 11400000, guid: 4cfea8786d80c304cb4a3becde4a837b, type: 2}
   _surroundingConfig: {fileID: 11400000, guid: e9c5b4933ff1ac9488a2e9968af07210, type: 2}
   _editorConfig: {fileID: 11400000, guid: 638a5fb5d5f737440a5496243b4f3765, type: 2}
+  _settings: {fileID: 11400000, guid: c9b5a2e45fc21f143ade15aed8d76604, type: 2}
 --- !u!4 &190267585
 Transform:
   m_ObjectHideFlags: 0

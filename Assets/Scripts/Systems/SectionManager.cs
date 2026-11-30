@@ -41,6 +41,12 @@ namespace Game.Systems
 
             float movement = Speed * Time.deltaTime;
 
+            Speed = Mathf.MoveTowards(
+                Speed,
+                40,
+                0.01f * Time.deltaTime
+            );
+
             if (_currentSection != null)
             {   
                 Vector3 position = _currentSection.Position;
@@ -68,7 +74,7 @@ namespace Game.Systems
             _previousSection = _currentSection;
             
             int random = UnityEngine.Random.Range(1,4);
-            var section = _factory.SpawnSection("01", new(-20, -20, -20));
+            var section = _factory.SpawnSection($"0{random}", new(-20, -20, -20));
             Vector3 targetEntryWorldPos = _currentSection.ExitWorldPosition;
             Vector3 entryOffsetWorld = section.EntryLocalOffset;
             section.Position = targetEntryWorldPos - entryOffsetWorld;
@@ -80,7 +86,7 @@ namespace Game.Systems
 
         private void Restart()
         {
-            // Reset speed
+            Speed = 10;
 
             _currentSection.OnUnloadPrevTriggered -= UnloadPreviousSection;
             _currentSection.OnLoadNewTriggered -= LoadNewSection;
